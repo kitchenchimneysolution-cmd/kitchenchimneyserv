@@ -6,9 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Kitchen Appliance Service & Repair in Ghaziabad & Noida</title>
-
 <meta name="description" content="Independent kitchen appliance service and repair appointment assistance for chimneys, hobs and gas stoves in Ghaziabad and Noida.">
-
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#101d35">
 
@@ -27,8 +25,8 @@ a{text-decoration:none;color:inherit}
  padding:65px 0;
  color:#fff;
  background:
- linear-gradient(90deg,rgba(8,19,39,.94),rgba(8,19,39,.65)),
- url("images/hero-kitchen.jpg") center/cover no-repeat
+ linear-gradient(90deg,rgba(8,19,39,.88),rgba(8,19,39,.52)),
+ url("images/chimney-hob-bg.jpg") center center/cover no-repeat
 }
 .hero-content{max-width:780px}
 .hero-logo{
@@ -129,7 +127,12 @@ a{text-decoration:none;color:inherit}
  transition:.3s
 }
 .service-card:hover{transform:translateY(-5px);box-shadow:0 10px 25px rgba(0,0,0,.09)}
-.service-card img{width:100%;height:190px;object-fit:cover;display:block}
+.service-card img{
+ width:100%;
+ height:190px;
+ object-fit:cover;
+ display:block
+}
 .service-card h3{color:#101d35;font-size:19px;padding:16px 15px 5px}
 .service-card p{color:#687386;font-size:14px;padding:0 15px 20px}
 
@@ -152,17 +155,10 @@ a{text-decoration:none;color:inherit}
 .process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .process-card{background:#fff;padding:28px;border-radius:10px;text-align:center}
 .process-number{
- width:48px;
- height:48px;
- border-radius:50%;
- display:flex;
- align-items:center;
- justify-content:center;
- margin:0 auto 15px;
- background:#ff8a24;
- color:#fff;
- font-size:22px;
- font-weight:bold
+ width:48px;height:48px;border-radius:50%;
+ display:flex;align-items:center;justify-content:center;
+ margin:0 auto 15px;background:#ff8a24;color:#fff;
+ font-size:22px;font-weight:bold
 }
 .process-card h3{color:#101d35;margin-bottom:8px}
 .process-card p{color:#687386;font-size:14px}
@@ -171,11 +167,8 @@ a{text-decoration:none;color:inherit}
 .areas-section{background:#fff;text-align:center}
 .area-tags{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
 .area-tags span{
- background:#f0f3f8;
- padding:10px 18px;
- border-radius:5px;
- color:#263247;
- font-size:14px
+ background:#f0f3f8;padding:10px 18px;border-radius:5px;
+ color:#263247;font-size:14px
 }
 
 /* FAQ */
@@ -191,18 +184,13 @@ footer{background:#101d35;color:#fff;padding:55px 0 20px}
 footer h3{color:#ff9b36;font-size:20px;margin-bottom:20px}
 footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
 .footer-links a{
- display:block;
- color:#e1e5ed;
- font-size:14px;
- margin-bottom:12px;
- transition:.2s
+ display:block;color:#e1e5ed;font-size:14px;
+ margin-bottom:12px;transition:.2s
 }
 .footer-links a:hover{color:#ff9b36}
 .footer-disclaimer{
  border-top:1px solid #33415a;
- margin-top:35px;
- padding-top:22px;
- text-align:center
+ margin-top:35px;padding-top:22px;text-align:center
 }
 .footer-disclaimer p{font-size:12px;color:#bfc8d7}
 
@@ -212,7 +200,11 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
  .footer-grid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:550px){
- .hero{min-height:650px;padding:55px 0;background-position:center}
+ .hero{
+  min-height:650px;
+  padding:55px 0;
+  background-position:center center
+ }
  .hero-content{width:92%}
  .hero-logo{width:210px;height:100px;margin-bottom:27px}
  .hero h1{font-size:39px;line-height:1.19}
@@ -239,12 +231,7 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
 <section class="hero">
  <div class="container hero-content">
 
-  <img
-   id="brandLogo"
-   class="hero-logo"
-   src=""
-   alt=""
-  >
+  <img id="brandLogo" class="hero-logo" src="" alt="">
 
   <h1 id="heroHeading">
    Kitchen Appliance
@@ -276,23 +263,10 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
 
   <form class="booking-form" id="bookingForm">
 
-   <input
-    type="text"
-    id="customerName"
-    placeholder="Your Name"
-    autocomplete="name"
-    required
-   >
+   <input type="text" id="customerName" placeholder="Your Name" autocomplete="name" required>
 
-   <input
-    type="tel"
-    id="customerPhone"
-    placeholder="10-digit Mobile Number"
-    inputmode="numeric"
-    pattern="[0-9]{10}"
-    maxlength="10"
-    required
-   >
+   <input type="tel" id="customerPhone" placeholder="10-digit Mobile Number"
+    inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required>
 
    <select id="appliance" required>
     <option value="">Select Appliance</option>
@@ -309,21 +283,11 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
     <option>Inspection</option>
    </select>
 
-   <input
-    type="text"
-    id="customerArea"
-    placeholder="Your Area / Location"
-    required
-   >
+   <input type="text" id="customerArea" placeholder="Your Area / Location" required>
 
-   <textarea
-    id="customerMessage"
-    placeholder="Describe your service requirement"
-   ></textarea>
+   <textarea id="customerMessage" placeholder="Describe your service requirement"></textarea>
 
-   <button type="submit">
-    Send Booking Request on WhatsApp
-   </button>
+   <button type="submit">Send Booking Request on WhatsApp</button>
 
   </form>
  </div>
@@ -341,25 +305,25 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
   <div class="service-grid">
 
    <div class="service-card">
-    <img src="images/chimney.jpg" alt="Kitchen chimney cleaning and repair" loading="lazy">
+    <img src="images/service-1.jpg" alt="Kitchen chimney cleaning and repair" loading="lazy">
     <h3>Chimney Service</h3>
     <p>Kitchen chimney cleaning, inspection, installation and repair assistance.</p>
    </div>
 
    <div class="service-card">
-    <img src="images/hob.jpg" alt="Kitchen hob service" loading="lazy">
+    <img src="images/service-2.jpg" alt="Kitchen hob service" loading="lazy">
     <h3>Hob Service</h3>
     <p>Kitchen hob inspection, maintenance and repair assistance.</p>
    </div>
 
    <div class="service-card">
-    <img src="images/gas-stove.jpg" alt="Kitchen gas stove service" loading="lazy">
+    <img src="images/service-3.jpg" alt="Kitchen gas stove service" loading="lazy">
     <h3>Gas Stove Service</h3>
     <p>Gas stove inspection, maintenance and service assistance.</p>
    </div>
 
    <div class="service-card">
-    <img src="images/cleaning.jpg" alt="Kitchen chimney deep cleaning" loading="lazy">
+    <img src="images/service-4.jpg" alt="Kitchen chimney deep cleaning" loading="lazy">
     <h3>Deep Cleaning</h3>
     <p>Kitchen chimney cleaning and maintenance enquiries.</p>
    </div>
@@ -393,7 +357,6 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
   </p>
 
   <h3>Kitchen Chimney Cleaning and Repair</h3>
-
   <p>
    Kitchen chimneys require regular cleaning and maintenance.
    Customers can enquire about filter cleaning, inspection,
@@ -401,7 +364,6 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
   </p>
 
   <h3>Kitchen Hob and Gas Stove Service</h3>
-
   <p>
    We accept enquiries for kitchen hob and gas stove inspection,
    maintenance and repair appointment assistance. Share the
@@ -409,7 +371,6 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
   </p>
 
   <h3>Our Service Locations</h3>
-
   <p>
    Service enquiries are accepted from Ghaziabad, Noida and nearby
    listed localities. Please contact us to confirm availability
@@ -562,19 +523,9 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
 
    <div>
     <h3>Kitchen Chimney Solution</h3>
-
     <p>Independent kitchen appliance service and repair appointment assistance.</p>
-
-    <p>
-     Phone:
-     <a href="tel:+918796284796">+91 8796284796</a>
-    </p>
-
-    <p>
-     Email:
-     <a href="mailto:kitchenchimneysolution@gmail.com">kitchenchimneysolution@gmail.com</a>
-    </p>
-
+    <p>Phone: <a href="tel:+918796284796">+91 8796284796</a></p>
+    <p>Email: <a href="mailto:kitchenchimneysolution@gmail.com">kitchenchimneysolution@gmail.com</a></p>
     <p>
      328, Village Chipiyana Khurd Urf Tigri,
      Street No. 6, Gol Chakkar,
@@ -584,7 +535,6 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
 
    <div>
     <h3>Brand Services</h3>
-
     <div class="footer-links">
      <a href="?brand=hafele">Häfele Appliance Service & Repair</a>
      <a href="?brand=siemens">Siemens Appliance Service & Repair</a>
@@ -597,7 +547,6 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
 
    <div>
     <h3>Quick Links</h3>
-
     <div class="footer-links">
      <a href="./">Home</a>
      <a href="#booking">Book Service</a>
@@ -614,7 +563,6 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
     © <span id="year"></span>
     Kitchen Chimney Solution. All Rights Reserved.
    </p>
-
    <p>
     Independent service provider. Not affiliated with or endorsed by
     the appliance manufacturers. All brand names and logos belong
@@ -627,6 +575,49 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
 
 <!-- EXTERNAL JAVASCRIPT -->
 <script src="brand-logic.js"></script>
+
+<script>
+document.getElementById("bookingForm").addEventListener("submit", function(event) {
+ event.preventDefault();
+
+ const name = document.getElementById("customerName").value.trim();
+ const phone = document.getElementById("customerPhone").value.trim();
+ const appliance = document.getElementById("appliance").value;
+ const service = document.getElementById("serviceType").value;
+ const area = document.getElementById("customerArea").value.trim();
+ const message = document.getElementById("customerMessage").value.trim();
+
+ const params = new URLSearchParams(window.location.search);
+ const brandNames = {
+  hafele:"Häfele",
+  siemens:"Siemens",
+  kaff:"KAFF",
+  cata:"Cata",
+  faber:"Faber",
+  elica:"Elica"
+ };
+
+ const selectedBrand =
+  brandNames[(params.get("brand") || "").toLowerCase()] || "Not specified";
+
+ const whatsappMessage =
+  "Kitchen Chimney Solution - Booking Request\n\n" +
+  "Brand: " + selectedBrand + "\n" +
+  "Name: " + name + "\n" +
+  "Mobile: " + phone + "\n" +
+  "Appliance: " + appliance + "\n" +
+  "Service: " + service + "\n" +
+  "Location: " + area + "\n" +
+  "Message: " + message;
+
+ const whatsappURL =
+  "https://wa.me/918796284796?text=" + encodeURIComponent(whatsappMessage);
+
+ window.open(whatsappURL, "_blank", "noopener");
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
 
 </body>
 </html>
