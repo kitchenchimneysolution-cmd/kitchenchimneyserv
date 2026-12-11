@@ -1,288 +1,910 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title id="pageTitle">Kitchen Appliances Care - Appliance Service & Repair</title>
-<meta name="description" content="Doorstep repair for Chimney, Hob, Gas Stove, Oven, Dishwasher in Manesar, Gurugram.">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<title>Kitchen Appliance Service & Repair in Ghaziabad & Noida</title>
+
+<meta name="description" content="Independent kitchen appliance service and repair assistance for chimneys, hobs and gas stoves in Ghaziabad and Noida. Book an appointment.">
+
+<meta name="robots" content="index, follow">
+
+<meta name="theme-color" content="#101d35">
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Plus Jakarta Sans',Arial,sans-serif}
-:root{--navy:#0A2540;--orange:#FF6B00;--green:#25D366;--bg:#F6F7F9;--yellow:#FFD166}
-body{background:var(--bg);color:#1a1a1a;line-height:1.6}
-a{text-decoration:none}
-.topbar{background:var(--navy);color:#fff;padding:10px 14px;font-size:12px;text-align:center;line-height:1.6}
-.topbar b{color:var(--yellow)}
-header{background:#fff;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:30;box-shadow:0 4px 20px rgba(0,0,0,.08)}
-.logo{line-height:1.1}
-.logo b{font-size:21px;color:var(--navy);letter-spacing:-.5px}
-.logo span{font-size:11px;font-weight:800;color:var(--orange);letter-spacing:1px}
-.logo small{font-size:11px;color:#64748b;font-weight:600;display:block;margin-top:2px}
-.head-btn{background:var(--orange);color:#fff;padding:11px 16px;border-radius:10px;font-weight:800;font-size:13px;white-space:nowrap}
-.worker-bar{background:var(--yellow);padding:11px 14px;text-align:center;font-weight:800;font-size:13px;display:none;line-height:1.5}
-.worker-bar a{color:var(--navy);text-decoration:underline}
-.search-hero{background:var(--navy);padding:20px 14px 26px;color:#fff}
-.search-hero h2{font-size:22px;text-align:center;line-height:1.3}
-.search-hero p{text-align:center;opacity:.85;font-size:13px;margin:6px 0 14px}
-.search-box{max-width:900px;margin:0 auto;display:flex;gap:8px;background:#fff;padding:8px;border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
-.search-box input{flex:1;border:0;outline:0;padding:13px;font-size:15px;min-width:0}
-.search-box button{background:var(--orange);color:#fff;border:0;padding:13px 20px;border-radius:10px;font-weight:800;cursor:pointer}
-.chips{max-width:900px;margin:14px auto 0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
-.chips button{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.3);padding:8px 14px;border-radius:20px;cursor:pointer;font-weight:700;font-size:13px}
-.chips button:hover{background:#fff;color:var(--navy)}
-.hero{max-width:1150px;margin:0 auto;padding:22px 14px;display:grid;grid-template-columns:1fr;gap:18px}
-.hero small{background:#FFF3E6;color:var(--orange);padding:7px 12px;border-radius:20px;font-weight:800;font-size:11px;display:inline-block}
-.hero h1{font-size:34px;line-height:1.12;margin:12px 0;color:var(--navy)}
-.hero h1 em{color:var(--orange);font-style:normal}
-.hero p{color:#475569;font-size:15px}
-.btn{display:inline-block;background:var(--orange);color:#fff;padding:14px 18px;border-radius:12px;font-weight:800;margin:6px 6px 0 0;font-size:14px}
-.btn2{background:var(--green)}
-.hero-img{border-radius:18px;overflow:hidden;position:relative;box-shadow:0 14px 30px rgba(0,0,0,.15)}
-.hero-img img{width:100%;height:280px;object-fit:cover;display:block}
-.hero-img .tag{position:absolute;left:12px;right:12px;bottom:12px;background:#fff;padding:11px;border-radius:12px;font-weight:800;font-size:13px;text-align:center;box-shadow:0 6px 16px rgba(0,0,0,.15)}
-.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
-.trust div{background:#fff;padding:12px 8px;border-radius:12px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.05)}
-.trust b{font-size:17px;display:block;color:var(--navy)}
-.trust span{font-size:11px;color:#64748b;font-weight:700}
-.wrap{max-width:1150px;margin:0 auto;padding:0 14px 30px}
-.sec-title{font-size:26px;color:var(--navy);margin:28px 0 6px;line-height:1.2}
-.sec-sub{color:#64748b;font-size:14px;margin-bottom:14px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.06);padding-bottom:12px}
-.card .img{height:120px;display:flex;align-items:center;justify-content:center;font-size:42px;background:linear-gradient(135deg,#E8EEF5,#FFF3E6)}
-.card h3{padding:10px 12px 4px;font-size:15px;color:var(--navy);line-height:1.3}
-.card p{padding:0 12px;font-size:13px;color:#64748b;line-height:1.5;min-height:58px}
-.price{padding:6px 12px;color:var(--orange);font-weight:800;font-size:13px}
-.card a{display:block;margin:8px 12px;text-align:center;background:var(--navy);color:#fff;padding:11px;border-radius:9px;font-weight:700;font-size:13px}
-.brand-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.brand-card{background:#fff;padding:16px 10px;border-radius:14px;text-align:center;box-shadow:0 4px 12px rgba(0,0,0,.05);cursor:pointer;border:2px solid transparent}
-.brand-card:hover{border-color:var(--orange)}
-.brand-card b{display:block;font-size:15px;color:var(--navy)}
-.brand-card span{font-size:11px;color:#64748b}
-.why{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.why div{background:#fff;padding:16px;border-radius:14px}
-.why b{font-size:15px}
-.why p{font-size:13px;color:#64748b;margin-top:4px}
-.steps{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.step{background:var(--navy);color:#fff;padding:16px;border-radius:14px}
-.step span{font-size:28px;font-weight:800;color:var(--yellow)}
-.step b{display:block;margin:4px 0}
-.step p{font-size:13px;opacity:.9}
-.review{background:#fff;padding:16px;border-radius:14px;margin:10px 0;box-shadow:0 2px 8px rgba(0,0,0,.05)}
-.review b{font-size:14px}
-.review p{font-size:13px;color:#475569;margin-top:4px}
-.review span{color:#F59E0B}
-.two{display:grid;grid-template-columns:1fr;gap:14px}
-.form{background:#fff;padding:20px;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.07)}
-.form h3{font-size:20px;color:var(--navy)}
-.form input,.form select,.form textarea{width:100%;padding:13px;margin:7px 0;border:1px solid #E2E8F0;border-radius:10px;font-size:15px}
-.form button{width:100%;padding:15px;background:var(--orange);color:#fff;border:0;border-radius:10px;font-weight:800;font-size:16px;cursor:pointer}
-.info{background:#fff;padding:20px;border-radius:16px}
-.info li{list-style:none;margin:9px 0;font-size:14px}
-.areas{display:flex;flex-wrap:wrap;gap:8px}
-.areas span{background:#F1F5F9;padding:8px 12px;border-radius:20px;font-size:12px;font-weight:700}
-.faq-item{background:#fff;padding:15px;border-radius:12px;margin:10px 0}
-.faq-item b{font-size:14px;color:var(--navy)}
-.faq-item p{font-size:13px;color:#475569;margin-top:4px}
-.results{padding:14px;display:none}
-.result-card{background:#fff;padding:16px;border-radius:14px;margin:10px 0;box-shadow:0 4px 14px rgba(0,0,0,.07)}
-.result-card b{font-size:16px;color:var(--navy)}
-.result-card p{font-size:13px;color:#64748b}
-.result-card a{display:inline-block;margin-top:8px;background:var(--navy);color:#fff;padding:10px 16px;border-radius:9px;font-weight:700}
-footer{background:var(--navy);color:#fff;padding:26px 14px;margin-top:10px}
-.foot h4{margin-bottom:8px}
-.foot p,.foot a{font-size:13px;color:#CBD5E1;line-height:1.8;display:block}
-.copy{text-align:center;padding-top:14px;font-size:11px;color:#94A3B8;border-top:1px solid rgba(255,255,255,.15);margin-top:14px}
-.debug{position:fixed;bottom:10px;left:10px;background:#000;color:#0F0;padding:7px 10px;border-radius:8px;font-size:11px;z-index:99}
-@media(min-width:800px){.hero{grid-template-columns:1.1fr .9fr;align-items:center}.hero h1{font-size:44px}.grid{grid-template-columns:repeat(3,1fr)}.brand-grid{grid-template-columns:repeat(6,1fr)}.why{grid-template-columns:repeat(4,1fr)}.steps{grid-template-columns:repeat(4,1fr)}.two{grid-template-columns:1fr 1fr}.search-hero h2{font-size:28px}}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #263247;
+    line-height: 1.6;
+    background: #fff;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 92%;
+    max-width: 1180px;
+    margin: auto;
+}
+
+/* HEADER */
+
+header {
+    background: #101d35;
+    padding: 15px 0;
+    color: white;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-area img {
+    width: 65px;
+    height: 55px;
+    object-fit: contain;
+    background: white;
+    border-radius: 6px;
+    padding: 3px;
+}
+
+.logo-area h2 {
+    font-size: 19px;
+    line-height: 1.3;
+}
+
+.logo-area p {
+    font-size: 12px;
+    color: #ffb35b;
+}
+
+.header-call {
+    background: #ff8a24;
+    padding: 10px 17px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: white;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 490px;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+    linear-gradient(90deg, rgba(8,19,39,.93), rgba(8,19,39,.48)),
+    url("images/hero-kitchen.jpg") center/cover no-repeat;
+    padding: 65px 0;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 49px);
+    line-height: 1.2;
+    margin-bottom: 17px;
+}
+
+.hero h1 span {
+    color: #ff9b36;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 24px;
+    color: #f0f0f0;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 23px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn-orange {
+    background: #ff8a24;
+    color: white;
+}
+
+.btn-white {
+    background: white;
+    color: #101d35;
+}
+
+/* BOOKING FORM */
+
+.booking-section {
+    padding: 55px 0;
+    background: #f4f6fa;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    color: #101d35;
+}
+
+.section-heading p {
+    color: #687386;
+    margin-top: 7px;
+}
+
+.booking-form {
+    max-width: 850px;
+    margin: auto;
+    padding: 28px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,.07);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d8dce5;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+.booking-form textarea {
+    grid-column: 1 / -1;
+    min-height: 95px;
+}
+
+.booking-form button {
+    grid-column: 1 / -1;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    background: #ff8a24;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* SERVICES */
+
+.services-section {
+    padding: 65px 0;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    border: 1px solid #e6e9ef;
+    border-radius: 10px;
+    overflow: hidden;
+    background: white;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,.09);
+}
+
+.service-card img {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+}
+
+.service-card h3 {
+    color: #101d35;
+    padding: 14px 14px 5px;
+    font-size: 19px;
+}
+
+.service-card p {
+    padding: 0 14px 18px;
+    color: #687386;
+    font-size: 14px;
+}
+
+/* CONTENT */
+
+.content-section {
+    padding: 60px 0;
+    background: #f4f6fa;
+}
+
+.content-section h2 {
+    color: #101d35;
+    margin-bottom: 16px;
+    font-size: 28px;
+}
+
+.content-section p {
+    margin-bottom: 15px;
+    color: #586477;
+}
+
+/* WHY CHOOSE US */
+
+.why-section {
+    padding: 60px 0;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.feature {
+    background: #f5f7fa;
+    padding: 25px;
+    border-radius: 9px;
+    text-align: center;
+}
+
+.feature h3 {
+    color: #101d35;
+    margin-bottom: 8px;
+}
+
+/* FAQ */
+
+.faq-section {
+    padding: 55px 0;
+    background: #f4f6fa;
+}
+
+.faq-section details {
+    background: white;
+    padding: 17px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+}
+
+.faq-section summary {
+    font-weight: bold;
+    cursor: pointer;
+    color: #101d35;
+}
+
+.faq-section details p {
+    padding-top: 12px;
+    color: #657084;
+}
+
+/* FOOTER */
+
+footer {
+    background: #101d35;
+    color: white;
+    padding: 50px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 35px;
+}
+
+footer h3 {
+    color: #ff9b36;
+    margin-bottom: 17px;
+}
+
+footer p {
+    color: #d1d8e3;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.footer-links a {
+    display: block;
+    margin-bottom: 11px;
+    color: #e1e5ed;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #ff9b36;
+}
+
+.copyright {
+    border-top: 1px solid #33415a;
+    margin-top: 35px;
+    padding-top: 20px;
+    text-align: center;
+    color: #bfc8d7;
+    font-size: 13px;
+}
+
+.disclaimer {
+    font-size: 12px;
+    color: #c4cede;
+    margin-top: 15px;
+}
+
+/* MOBILE */
+
+@media(max-width: 800px) {
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 550px) {
+    .header-inner {
+        flex-direction: column;
+    }
+
+    .logo-area {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 440px;
+    }
+
+    .booking-form {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .booking-form textarea,
+    .booking-form button {
+        grid-column: auto;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .service-card img {
+        height: 125px;
+    }
+
+    .service-card h3 {
+        font-size: 15px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+}
 </style>
 </head>
+
 <body>
 
-<div class="topbar">📍 Manesar | Gurugram | Delhi NCR - Same Day Doorstep Service &nbsp;|&nbsp; ⏰ <b>8 AM - 9 PM</b> &nbsp;|&nbsp; 🛡️ 90 Days Warranty</div>
+<!-- HEADER -->
 
-<header><div class="logo"><b>Kitchen Appliances Care</b><span id="headerBrand">APPLIANCE SERVICE & REPAIR</span><small>Manesar • Gurugram</small></div><a class="head-btn" href="#book">Book Service</a></header>
+<header>
+<div class="container header-inner">
 
-<div class="worker-bar" id="workerBar">👷 WORKER MODE ON - Saare Brand dikhenge | <a href="?worker=0">Band Karo</a></div>
+<div class="logo-area">
+    <img id="brandLogo"
+         src="images/logo.png"
+         alt="Kitchen Chimney Solution">
 
-<div class="search-hero">
-<h2 id="searchTitle">Kya Repair Karwana Hai?</h2>
-<p id="searchSub">Brand ya Appliance likho - Chimney, Hob, Gas Stove, Oven</p>
-<div class="search-box"><input id="searchInput" placeholder="Search - Siemens, Hafele, Kaff, Cata, Faber, Elica, Chimney..."><button onclick="doSearch()">Search</button></div>
-<div class="chips"><button onclick="quickSearch('Siemens')">Siemens</button><button onclick="quickSearch('Hafele')">Hafele</button><button onclick="quickSearch('Kaff')">Kaff</button><button onclick="quickSearch('Cata')">Cata</button><button onclick="quickSearch('Faber')">Faber</button><button onclick="quickSearch('Elica')">Elica</button></div>
+    <div>
+        <h2 id="brandName">Kitchen Chimney Solution</h2>
+        <p>Independent Appliance Service</p>
+    </div>
 </div>
 
-<div class="results" id="resultsBox"></div>
+<a class="header-call" href="tel:+918796284796">
+    Call Now
+</a>
 
-<div id="mainContent">
+</div>
+</header>
+
+<!-- HERO -->
+
 <section class="hero">
-<div><small id="heroSmall">CHIMNEY | HOB | GAS STOVE | OVEN | DISHWASHER</small><h1 id="heroTitle">Kitchen Appliance <em>Service & Repair</em> At Your Doorstep</h1><p id="heroDesc">Chimney me suction kam, Hob me flame problem, Oven heat nahi kar raha ya Dishwasher leak ho raha hai? Trained technician aapke ghar pe hi repair karenge. Transparent charges, genuine parts.</p><a class="btn" href="#book">Book Service Now →</a><a class="btn btn2" href="https://wa.me/919999999999">WhatsApp Us</a><div class="trust"><div><b>4.8 ★</b><span>1200+ Reviews</span></div><div><b>2-4 Hrs</b><span>Same Day Visit</span></div><div><b>90 Days</b><span>Warranty</span></div></div></div>
-<div class="hero-img"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=900&q=80"><div class="tag" id="heroTag">✔ Doorstep Repair Available Today</div></div>
+<div class="container hero-content">
+
+<h1>
+    <span id="heroBrand">Kitchen Appliance</span>
+    Service & Repair
+    <br>in Ghaziabad & Noida
+</h1>
+
+<p>
+    Kitchen chimney, hob and gas stove cleaning,
+    inspection, installation and repair appointment assistance.
+</p>
+
+<div class="hero-buttons">
+    <a href="#booking" class="btn btn-orange">
+        Book Service
+    </a>
+
+    <a href="tel:+918796284796" class="btn btn-white">
+        Call Now
+    </a>
+</div>
+
+</div>
 </section>
 
-<div class="wrap">
-<h2 class="sec-title" id="brandTitle">Popular Brands We Repair</h2><p class="sec-sub">Brand pe click karo, uska page khul jayega.</p>
-<div class="brand-grid" id="brandGrid">
-<div class="brand-card" onclick="openBrand('Siemens')"><b>SIEMENS</b><span>Chimney • Hob • Oven</span></div>
-<div class="brand-card" onclick="openBrand('Hafele')"><b>HAFELE</b><span>Chimney • Hob • Oven</span></div>
-<div class="brand-card" onclick="openBrand('Kaff')"><b>KAFF</b><span>Chimney • Hob • Oven</span></div>
-<div class="brand-card" onclick="openBrand('Cata')"><b>CATA</b><span>Chimney • Hob • Oven</span></div>
-<div class="brand-card" onclick="openBrand('Faber')"><b>FABER</b><span>Chimney • Hob • Oven</span></div>
-<div class="brand-card" onclick="openBrand('Elica')"><b>ELICA</b><span>Chimney • Hob • Oven</span></div>
+<!-- BOOKING -->
+
+<section class="booking-section" id="booking">
+<div class="container">
+
+<div class="section-heading">
+    <h2>Book Your Service</h2>
+    <p>Submit your details to request an appointment.</p>
 </div>
 
-<h2 class="sec-title" id="serviceHeading">We Repair All Major Brands - Chimney, Hob, Gas Stove, Oven</h2><p class="sec-sub" id="serviceSub">Select your appliance. Technician will visit with tools & common spare parts.</p>
-<div class="grid">
-<div class="card"><div class="img">🔥</div><h3 id="c1">Chimney Repair</h3><p id="d1">Suction kam, awaz, motor, PCB, auto-clean repair + deep cleaning.</p><div class="price">Visit ₹199/- Adjusted in Repair</div><a href="#book">Book Chimney Repair →</a></div>
-<div class="card"><div class="img">🍳</div><h3 id="c2">Hob / Gas Stove Repair</h3><p id="d2">Ignition fail, low flame, gas leakage, burner jam, glass top change.</p><div class="price">Visit ₹199/- Adjusted in Repair</div><a href="#book">Book Hob Repair →</a></div>
-<div class="card"><div class="img">♨️</div><h3 id="c3">Built-in Oven Repair</h3><p id="d3">Heat nahi ho raha, timer, fan, door lock, display error repair.</p><div class="price">Visit ₹199/- Adjusted in Repair</div><a href="#book">Book Oven Repair →</a></div>
-<div class="card"><div class="img">🍽️</div><h3 id="c4">Dishwasher Repair</h3><p id="d4">Bartan saaf nahi, paani leak, drainage, beep / error code repair.</p><div class="price">Visit ₹199/- Adjusted in Repair</div><a href="#book">Book Dishwasher Repair →</a></div>
-<div class="card"><div class="img">🧹</div><h3 id="c5">Chimney Deep Cleaning</h3><p id="d5">Auto-clean chimney ki full deep cleaning, oil-grease removal.</p><div class="price">Starting ₹999/-</div><a href="#book">Book Cleaning →</a></div>
-<div class="card"><div class="img">🛠️</div><h3 id="c6">Installation</h3><p id="d6">Naya chimney / hob install ya shift karna hai? Safe installation.</p><div class="price">On Inspection</div><a href="#book">Book Installation →</a></div>
+<form class="booking-form" id="bookingForm">
+
+<input type="text" id="customerName"
+       placeholder="Your Name" required>
+
+<input type="tel" id="customerPhone"
+       placeholder="Mobile Number"
+       pattern="[0-9]{10}" maxlength="10" required>
+
+<select id="appliance" required>
+    <option value="">Select Appliance</option>
+    <option>Kitchen Chimney</option>
+    <option>Kitchen Hob</option>
+    <option>Gas Stove</option>
+</select>
+
+<select id="serviceType" required>
+    <option value="">Select Service</option>
+    <option>Cleaning</option>
+    <option>Repair</option>
+    <option>Installation</option>
+    <option>Inspection</option>
+</select>
+
+<input type="text" id="customerArea"
+       placeholder="Your Area / Location" required>
+
+<textarea id="customerMessage"
+          placeholder="Describe your service requirement"></textarea>
+
+<button type="submit">
+    Send Booking Request on WhatsApp
+</button>
+
+</form>
+</div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="services-section">
+<div class="container">
+
+<div class="section-heading">
+    <h2>Our Services</h2>
+    <p>Kitchen appliance service and repair assistance.</p>
 </div>
 
-<h2 class="sec-title">Why Choose Us</h2><div class="why"><div><b>🏠 Doorstep Service</b><p>Ghar pe hi repair, le jane ki zaroorat nahi.</p></div><div><b>👨‍🔧 Trained Technicians</b><p>5+ saal experience, sabhi major brands ka kaam.</p></div><div><b>💰 Transparent Pricing</b><p>Pehle price confirm, fir repair.</p></div><div><b>🛡️ 90 Days Warranty</b><p>Kaam pe 90 din ki service warranty.</p></div></div>
+<div class="service-grid">
 
-<h2 class="sec-title">How It Works</h2><div class="steps"><div class="step"><span>01</span><b>Book Karo</b><p>Form bharo ya WhatsApp karo.</p></div><div class="step"><span>02</span><b>Time Confirm</b><p>Technician 2-4 ghante me time dega.</p></div><div class="step"><span>03</span><b>Ghar Pe Repair</b><p>Technician tools ke saath aayega.</p></div><div class="step"><span>04</span><b>Pay After Service</b><p>Kaam check karo, fir UPI / Cash se pay karo.</p></div></div>
-
-<h2 class="sec-title">Customer Reviews</h2>
-<div class="review"><span>★★★★★</span><b> Ramesh - Manesar</b><p>Chimney ki suction bilkul khatam ho gayi thi, 1 ghante me sahi kar diya. Price pehle bata diya tha.</p></div>
-<div class="review"><span>★★★★★</span><b> Priya - Gurugram Sec 47</b><p>Hob ka glass change karwana tha, same day ho gaya. Very professional.</p></div>
-<div class="review"><span>★★★★☆</span><b> Amit - IMT Manesar</b><p>Oven heat nahi kar raha tha, sensor change hua. Ab sahi chal raha hai.</p></div>
-
-<div class="two" style="margin-top:26px">
-<div class="form" id="book"><h3 id="bookTitle">Request Service - Free Call Back</h3><p style="font-size:13px;color:#64748b">Form bharo, 15 minute me call aayega.</p><input id="name" placeholder="Your Name *"><input id="phone" placeholder="Mobile Number *"><select id="appliance"><option>Chimney</option><option>Hob</option><option>Gas Stove</option><option>Built-in Oven</option><option>Dishwasher</option><option>Chimney Deep Cleaning</option></select><select id="brandSelect"><option>Brand - Siemens</option><option>Brand - Hafele</option><option>Brand - Kaff</option><option>Brand - Cata</option><option>Brand - Faber</option><option>Brand - Elica</option><option>Other Brand</option></select><textarea id="issue" placeholder="Kya problem hai? Jaise - Chimney me awaz aa rahi hai"></textarea><button onclick="bookNow(event)">Book Service - Call Back →</button><p style="font-size:11px;color:#94A3B8;margin-top:8px;text-align:center">No advance payment. Pay after service.</p></div>
-<div class="info"><h3>Service Details</h3><li>📍 <b>Area:</b> Manesar, Gurugram, IMT Manesar, Sohna Road, Dwarka Expressway</li><li>⏰ <b>Timing:</b> Mon - Sun, 8 AM - 9 PM</li><li>💳 <b>Payment:</b> UPI, Cash, Card</li><li>🧾 <b>Bill:</b> Har service pe proper bill</li><li>📞 <b>Emergency?</b> WhatsApp pe URGENT likho</li><h3 style="margin-top:14px">We Serve In</h3><div class="areas"><span>Manesar</span><span>IMT Manesar</span><span>Gurugram</span><span>Sohna Road</span><span>Sector 14</span><span>Sector 47</span><span>New Gurugram</span><span>Dwarka Expressway</span></div></div>
+<div class="service-card">
+    <img src="images/chimney.jpg"
+         alt="Kitchen chimney service">
+    <h3>Chimney Service</h3>
+    <p>Chimney inspection, cleaning, installation and repair assistance.</p>
 </div>
 
-<h2 class="sec-title">FAQ</h2><div class="faq-item"><b>Visit charge kya hai?</b><p>Visit charge ₹199 hai, jo repair karane pe adjust ho jata hai.</p></div><div class="faq-item"><b id="faqQ">Do you repair Siemens appliances?</b><p id="faqA">Yes, we repair Siemens Chimney, Hob, Gas Stove, Oven and Dishwasher at your doorstep.</p></div><div class="faq-item"><b>Spare parts genuine honge?</b><p>Haan, genuine / OEM quality parts lagenge, bill ke saath.</p></div>
-</div>
+<div class="service-card">
+    <img src="images/hob.jpg"
+         alt="Kitchen hob service">
+    <h3>Hob Service</h3>
+    <p>Kitchen hob inspection, maintenance and repair assistance.</p>
 </div>
 
-<footer><div class="foot"><h4 id="footerBrand">Kitchen Appliances Care - Appliance Service & Repair</h4><p>Doorstep repair for Chimney, Hob, Gas Stove, Oven, Dishwasher in Manesar & Gurugram.</p><p style="margin-top:10px">Independent repair service provider. All brand names are used for identification of appliances to be repaired only. We are not the brand owner.</p><p style="margin-top:10px">© 2026 Kitchen Appliances Care | Privacy Policy | Terms | Sitemap</p></div><div class="copy" id="debug">MODE: SIMPLE | PAGE: HOME</div></footer>
-<div class="debug" id="debug2">PAGE: HOME</div>
+<div class="service-card">
+    <img src="images/gas-stove.jpg"
+         alt="Gas stove repair">
+    <h3>Gas Stove Service</h3>
+    <p>Gas stove inspection, maintenance and service assistance.</p>
+</div>
+
+<div class="service-card">
+    <img src="images/cleaning.jpg"
+         alt="Kitchen chimney cleaning">
+    <h3>Deep Cleaning</h3>
+    <p>Kitchen chimney cleaning and maintenance services.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTENT -->
+
+<section class="content-section">
+<div class="container">
+
+<h2 id="contentHeading">
+    Kitchen Appliance Service & Repair in Ghaziabad & Noida
+</h2>
+
+<p>
+    Kitchen Chimney Solution provides independent kitchen appliance
+    service and repair appointment assistance in Ghaziabad and Noida.
+    Our service enquiries cover kitchen chimneys, kitchen hobs and
+    gas stoves.
+</p>
+
+<p>
+    Customers can contact us for cleaning, inspection, installation
+    and repair requirements. Service availability and final charges
+    are confirmed after discussing the appliance and its condition.
+</p>
+
+<p>
+    We aim to make service booking simple through phone and WhatsApp.
+    Share your appliance details and location to request an appointment.
+</p>
+
+<h2>Service Areas</h2>
+
+<p>
+    Ghaziabad, Indirapuram, Vaishali, Vasundhara, Kaushambi,
+    Raj Nagar, Raj Nagar Extension, Kavi Nagar, Shastri Nagar,
+    Sahibabad, Mohan Nagar, Crossings Republik, Chipiyana Khurd
+    and Noida.
+</p>
+
+</div>
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section class="why-section">
+<div class="container">
+
+<div class="section-heading">
+    <h2>Why Choose Us?</h2>
+    <p>Simple and transparent service appointment assistance.</p>
+</div>
+
+<div class="features">
+
+<div class="feature">
+    <h3>Easy Booking</h3>
+    <p>Request an appointment through phone or WhatsApp.</p>
+</div>
+
+<div class="feature">
+    <h3>Service Information</h3>
+    <p>Discuss appliance issues and service requirements before booking.</p>
+</div>
+
+<div class="feature">
+    <h3>Local Service Areas</h3>
+    <p>Service enquiries for Ghaziabad and Noida locations.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+
+<section class="faq-section">
+<div class="container">
+
+<div class="section-heading">
+    <h2>Frequently Asked Questions</h2>
+</div>
+
+<details>
+    <summary>Which appliances can I book for?</summary>
+    <p>Kitchen chimneys, kitchen hobs and gas stoves.</p>
+</details>
+
+<details>
+    <summary>Do you provide chimney cleaning?</summary>
+    <p>You can contact us to enquire about chimney cleaning availability.</p>
+</details>
+
+<details>
+    <summary>Which locations do you cover?</summary>
+    <p>Ghaziabad and Noida service areas.</p>
+</details>
+
+<details>
+    <summary>How can I book an appointment?</summary>
+    <p>Use the booking form or call the contact number.</p>
+</details>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+<div class="footer-grid">
+
+<div>
+    <h3 id="footerBrand">Kitchen Chimney Solution</h3>
+
+    <p>
+        Independent kitchen appliance service and repair
+        appointment assistance in Ghaziabad and Noida.
+    </p>
+
+    <p>Phone: +91 8796284796</p>
+    <p>Email: kitchenchimneysolution@gmail.com</p>
+
+    <p>
+        328, Village Chipiyana Khurd Urf Tigri,
+        Street No. 6, Gol Chakkar,
+        Ghaziabad, UP 201009.
+    </p>
+</div>
+
+<div>
+    <h3>Brand Services</h3>
+
+    <div class="footer-links">
+
+        <a href="?brand=hafele">
+            Häfele Appliance Service & Repair
+        </a>
+
+        <a href="?brand=siemens">
+            Siemens Appliance Service & Repair
+        </a>
+
+        <a href="?brand=kaff">
+            Kaff Appliance Service & Repair
+        </a>
+
+        <a href="?brand=cata">
+            Cata Appliance Service & Repair
+        </a>
+
+        <a href="?brand=faber">
+            Faber Appliance Service & Repair
+        </a>
+
+        <a href="?brand=elica">
+            Elica Appliance Service & Repair
+        </a>
+
+    </div>
+</div>
+
+<div>
+    <h3>Quick Links</h3>
+
+    <div class="footer-links">
+        <a href="./">Home</a>
+        <a href="#booking">Book Service</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-and-conditions.html">Terms & Conditions</a>
+    </div>
+</div>
+
+</div>
+
+<div class="copyright">
+    © <span id="year"></span> Kitchen Chimney Solution.
+    All Rights Reserved.
+
+    <p class="disclaimer" id="brandDisclaimer">
+        Independent service provider. Not affiliated with or
+        endorsed by any appliance manufacturer.
+        Brand names and logos belong to their respective owners.
+    </p>
+</div>
+
+</div>
+</footer>
+
+<!-- JAVASCRIPT DYNAMIC BRAND LOGIC -->
 
 <script>
-// ===== ALL LOGIC IN ONE - LOCKED FINAL =====
-const brands = ["siemens","hafele","kaff","cata","faber","elica"];
-const pages = brands.map(b => ({ brand: b, title: b.charAt(0).toUpperCase()+b.slice(1)+" Appliance Service & Repair", desc: b.charAt(0).toUpperCase()+b.slice(1)+" Chimney, Hob, Gas Stove, Oven, Dishwasher Repair at doorstep", link: "/?brand="+b }));
-function cap(s){ return s.charAt(0).toUpperCase()+s.slice(1).toLowerCase(); }
 
-// WORKER MODE CHECK
-const params = new URLSearchParams(window.location.search);
-let wp = params.get("worker");
-if(wp==="1") localStorage.setItem("workerMode","1");
-if(wp==="0") localStorage.setItem("workerMode","0");
-let isWorker = localStorage.getItem("workerMode")==="1";
-if(isWorker){
-  document.getElementById("workerBar").style.display="block";
-  document.getElementById("debug").innerText="MODE: WORKER | All Brand Visible";
-}
+/*
+  Only these brand elements change:
+  1. Logo
+  2. Page title
+  3. Brand name
+*/
 
-function openBrand(name){
-  // Worker ho ya Normal, Brand Page khulega - lekin Normal ko Simple dikhega pehle, Worker ko Brand dikhega
-  window.location.href = window.location.pathname + "?brand=" + name.toLowerCase() + (isWorker ? "&worker=1" : "");
-}
-function quickSearch(n){ document.getElementById("searchInput").value=n; doSearch(); }
+const brands = {
 
-function doSearch(){
-  let q = document.getElementById("searchInput").value.trim().toLowerCase();
-  if(!q){ alert("Kuch likh ke Search karo - Siemens, Hafele, Chimney..."); return; }
-  // NORMAL MODE - Brand likhega to bhi Simple Page hi dikhega, Brand Page nahi
-  if(!isWorker){
-    let isBrandSearch = brands.some(b=>q.includes(b));
-    if(isBrandSearch){
-      document.getElementById("resultsBox").style.display="none";
-      document.getElementById("mainContent").style.display="block";
-      alert("Service available hai. Neeche Book karo, technician call karega.");
-      return;
+    hafele: {
+        name: "Häfele",
+        logo: "images/hafele.png"
+    },
+
+    siemens: {
+        name: "Siemens",
+        logo: "images/siemens.png"
+    },
+
+    kaff: {
+        name: "Kaff",
+        logo: "images/kaff.png"
+    },
+
+    cata: {
+        name: "Cata",
+        logo: "images/cata.png"
+    },
+
+    faber: {
+        name: "Faber",
+        logo: "images/faber.png"
+    },
+
+    elica: {
+        name: "Elica",
+        logo: "images/elica.png"
     }
-    // Normal search - Chimney etc.
-    document.getElementById("mainContent").style.display="block";
-    document.getElementById("resultsBox").style.display="none";
-    document.getElementById("book").scrollIntoView({behavior:"smooth"});
-    return;
-  }
-  // WORKER MODE - Saare Brand dikhenge
-  let found = pages.filter(p=> q.includes(p.brand) || p.brand.includes(q) || p.desc.toLowerCase().includes(q));
-  if(q.includes("chimney")||q.includes("hob")||q.includes("gas")||q.includes("oven")||q.includes("dishwasher")||q.includes("repair")||q.includes("service")){
-    found = pages;
-  }
-  if(found.length===0){ alert("Brand nahi mila. Try: Siemens, Hafele, Kaff, Cata, Faber, Elica"); return; }
-  let html="<h3 style='font-size:20px;color:#0A2540'>Worker Results - "+found.length+" Brand Page Mile:</h3>";
-  found.forEach(p=>{
-    let B=cap(p.brand);
-    html+=`<div class="result-card"><b>${B} Appliance Service & Repair</b><p>${B} Chimney, Hob, Gas Stove, Oven, Dishwasher Repair - Doorstep Service</p><a href="/?brand=${p.brand}&worker=1">Open ${B} Page →</a></div>`;
-  });
-  document.getElementById("resultsBox").innerHTML=html;
-  document.getElementById("resultsBox").style.display="block";
-  document.getElementById("mainContent").style.display="none";
+
+};
+
+// Read brand from URL
+
+const params = new URLSearchParams(window.location.search);
+
+const selectedBrand = params.get("brand");
+
+const brand = selectedBrand
+    ? brands[selectedBrand.toLowerCase()]
+    : null;
+
+// Change only brand logo, name and title
+
+if (brand) {
+
+    document.getElementById("brandLogo").src = brand.logo;
+
+    document.getElementById("brandLogo").alt =
+        brand.name + " appliance service enquiry";
+
+    document.getElementById("brandName").textContent =
+        brand.name;
+
+    document.getElementById("heroBrand").textContent =
+        brand.name + " Appliance";
+
+    document.getElementById("footerBrand").textContent =
+        brand.name + " Appliance Service";
+
+    document.title =
+        brand.name +
+        " Appliance Service & Repair in Ghaziabad & Noida";
+
+    document.querySelector('meta[name="description"]').content =
+        "Independent " + brand.name +
+        " appliance service and repair appointment assistance for chimney, hob and gas stove in Ghaziabad and Noida.";
+
+} else {
+
+    document.getElementById("brandLogo").src = "images/logo.png";
+
+    document.title =
+        "Kitchen Appliance Service & Repair in Ghaziabad & Noida";
+
 }
 
-function applyBrandPage(B){
-  document.title = B+" Appliance Service & Repair | Kitchen Appliances Care";
-  document.getElementById("headerBrand").innerText = B.toUpperCase()+" APPLIANCE SERVICE & REPAIR";
-  document.getElementById("searchTitle").innerText = B+" Service - Kya Repair Karwana Hai?";
-  document.getElementById("searchSub").innerText = B+" Chimney, Hob, Gas Stove, Oven - Brand likho";
-  document.getElementById("heroSmall").innerText = B.toUpperCase()+" CHIMNEY | HOB | GAS STOVE | OVEN | DISHWASHER";
-  document.getElementById("heroTitle").innerHTML = B+" Appliance <em>Service & Repair</em> At Your Doorstep";
-  document.getElementById("heroDesc").innerText = "Same-day doorstep repair for "+B+" Chimney, Hob, Gas Stove, Oven & Dishwasher. Trained technicians, genuine parts, 90 days service warranty.";
-  document.getElementById("heroTag").innerText = "✔ "+B+" Doorstep Repair Available Today";
-  document.getElementById("brandTitle").innerText = "Other Brands We Repair";
-  document.getElementById("serviceHeading").innerText = "We Repair All Major "+B+" Appliances - Chimney, Hob, Gas Stove, Oven";
-  document.getElementById("serviceSub").innerText = "Select your "+B+" appliance. Technician will visit with tools & common spare parts.";
-  document.getElementById("c1").innerText = B+" Chimney Repair";
-  document.getElementById("c2").innerText = B+" Hob / Gas Stove Repair";
-  document.getElementById("c3").innerText = B+" Built-in Oven Repair";
-  document.getElementById("c4").innerText = B+" Dishwasher Repair";
-  document.getElementById("c5").innerText = B+" Chimney Deep Cleaning";
-  document.getElementById("c6").innerText = B+" Installation";
-  document.getElementById("d1").innerText = B+" Chimney - Suction kam, awaz, motor, PCB, auto-clean repair + deep cleaning.";
-  document.getElementById("d2").innerText = B+" Hob / Gas Stove - Ignition fail, low flame, leakage, burner jam, glass top change.";
-  document.getElementById("d3").innerText = B+" Built-in Oven - Heat nahi ho raha, timer, fan, door lock, display error repair.";
-  document.getElementById("d4").innerText = B+" Dishwasher - Bartan saaf nahi, paani leak, drainage, error code repair.";
-  document.getElementById("bookTitle").innerText = "Request Service For "+B+" - Free Call Back";
-  document.getElementById("faqQ").innerText = "Do you repair "+B+" appliances?";
-  document.getElementById("faqA").innerText = "Yes, we repair "+B+" Chimney, Hob, Gas Stove, Oven and Dishwasher at your doorstep.";
-  document.getElementById("footerBrand").innerText = B+" Appliance Service & Repair - Kitchen Appliances Care";
-  document.getElementById("brandSelect").value = "Brand - "+B;
-  document.getElementById("debug").innerText = "MODE: "+(isWorker?"WORKER":"SIMPLE")+" | PAGE: "+B.toUpperCase();
-  document.getElementById("debug2").innerText = "PAGE: "+B.toUpperCase()+" | Brand Page Open";
-  localStorage.setItem("lastPage", B);
-  console.log("TRACK: Customer opened BRAND PAGE - "+B);
-}
+// WhatsApp booking
 
-function applyHomePage(){
-  document.getElementById("debug").innerText = "MODE: "+(isWorker?"WORKER":"SIMPLE")+" | PAGE: HOME";
-  document.getElementById("debug2").innerText = "PAGE: HOME | No Brand";
-  localStorage.setItem("lastPage","HOME");
-  console.log("TRACK: Customer opened HOME PAGE");
-}
+document.getElementById("bookingForm").addEventListener(
+    "submit",
+    function(event) {
 
-// PAGE DETECT - URL se pata chalega konsa page khula
-let brandParam = params.get("brand");
-if(brandParam){
-  let clean = brandParam.trim().toLowerCase();
-  let found = brands.find(b=> clean.includes(b) || b.includes(clean));
-  if(found && isWorker){ applyBrandPage(cap(found)); }
-  else if(found && !isWorker){
-    // Normal customer ko Brand Page nahi, Simple Page hi dikhega - lekin Title me Brand rahega taaki Search Engine ko pata chale
-    document.title = cap(found)+" Appliance Service & Repair | Kitchen Appliances Care";
-    document.getElementById("debug").innerText = "MODE: SIMPLE | PAGE: HOME (Brand Hidden)";
-    document.getElementById("debug2").innerText = "PAGE: HOME - Brand Hidden For Customer";
-  } else { applyHomePage(); }
-} else { applyHomePage(); }
+        event.preventDefault();
 
-function bookNow(e){
-  e.preventDefault();
-  let n=document.getElementById("name").value;
-  let p=document.getElementById("phone").value;
-  let a=document.getElementById("appliance").value;
-  let b=document.getElementById("brandSelect").value;
-  let page=localStorage.getItem("lastPage")||"HOME";
-  let msg="Hi, Service Book karni hai. PAGE: "+page+", Name: "+n+", Phone: "+p+", Appliance: "+a+", "+b;
-  window.open("https://wa.me/919999999999?text="+encodeURIComponent(msg),"_blank");
-}
+        const name =
+            document.getElementById("customerName").value.trim();
+
+        const phone =
+            document.getElementById("customerPhone").value.trim();
+
+        const appliance =
+            document.getElementById("appliance").value;
+
+        const service =
+            document.getElementById("serviceType").value;
+
+        const area =
+            document.getElementById("customerArea").value.trim();
+
+        const message =
+            document.getElementById("customerMessage").value.trim();
+
+        const selectedName = brand ? brand.name : "General enquiry";
+
+        const whatsappMessage =
+            "Kitchen Chimney Solution - Service Request\n\n" +
+            "Brand: " + selectedName + "\n" +
+            "Name: " + name + "\n" +
+            "Mobile: " + phone + "\n" +
+            "Appliance: " + appliance + "\n" +
+            "Service: " + service + "\n" +
+            "Location: " + area + "\n" +
+            "Message: " + message;
+
+        const whatsappURL =
+            "https://wa.me/918796284796?text=" +
+            encodeURIComponent(whatsappMessage);
+
+        window.open(whatsappURL, "_blank");
+
+    }
+);
+
+// Current year
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
 </script>
+
 </body>
 </html>
