@@ -7,10 +7,9 @@
 
 <title>Kitchen Appliance Service & Repair in Ghaziabad & Noida</title>
 
-<meta name="description" content="Independent kitchen appliance service and repair assistance for chimneys, hobs and gas stoves in Ghaziabad and Noida. Book an appointment.">
+<meta name="description" content="Independent kitchen appliance service and repair appointment assistance for chimneys, hobs and gas stoves in Ghaziabad and Noida.">
 
 <meta name="robots" content="index, follow">
-
 <meta name="theme-color" content="#101d35">
 
 <style>
@@ -20,11 +19,15 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    font-family: Arial, sans-serif;
-    color: #263247;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #273348;
     line-height: 1.6;
-    background: #fff;
+    background: #ffffff;
 }
 
 a {
@@ -38,98 +41,78 @@ a {
     margin: auto;
 }
 
-/* HEADER */
-
-header {
-    background: #101d35;
-    padding: 15px 0;
-    color: white;
-}
-
-.header-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 15px;
-}
-
-.logo-area {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-.logo-area img {
-    width: 65px;
-    height: 55px;
-    object-fit: contain;
-    background: white;
-    border-radius: 6px;
-    padding: 3px;
-}
-
-.logo-area h2 {
-    font-size: 19px;
-    line-height: 1.3;
-}
-
-.logo-area p {
-    font-size: 12px;
-    color: #ffb35b;
-}
-
-.header-call {
-    background: #ff8a24;
-    padding: 10px 17px;
-    border-radius: 5px;
-    font-weight: bold;
-    color: white;
-}
-
-/* HERO */
+/* HERO SECTION */
 
 .hero {
-    min-height: 490px;
+    min-height: 650px;
     display: flex;
     align-items: center;
-    color: white;
-    background:
-    linear-gradient(90deg, rgba(8,19,39,.93), rgba(8,19,39,.48)),
-    url("images/hero-kitchen.jpg") center/cover no-repeat;
     padding: 65px 0;
+    color: white;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(8, 19, 39, .94),
+        rgba(8, 19, 39, .65)
+    ),
+    url("images/hero-kitchen.jpg") center/cover no-repeat;
 }
 
 .hero-content {
-    max-width: 650px;
+    max-width: 780px;
 }
 
+/* BRAND LOGO */
+
+.hero-logo {
+    display: block;
+    width: 250px;
+    height: 115px;
+    object-fit: contain;
+    background: #ffffff;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+/* MAIN HEADING */
+
 .hero h1 {
-    font-size: clamp(32px, 5vw, 49px);
-    line-height: 1.2;
-    margin-bottom: 17px;
+    font-size: clamp(38px, 5.5vw, 60px);
+    font-weight: 800;
+    line-height: 1.17;
+    color: white;
+    margin-bottom: 24px;
 }
 
 .hero h1 span {
-    color: #ff9b36;
+    color: #ff9635;
 }
 
 .hero p {
-    font-size: 17px;
-    margin-bottom: 24px;
-    color: #f0f0f0;
+    font-size: 19px;
+    line-height: 1.7;
+    color: #f0f2f6;
+    margin-bottom: 28px;
+    max-width: 680px;
 }
+
+/* BUTTONS */
 
 .hero-buttons {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 15px;
 }
 
 .btn {
     display: inline-block;
-    padding: 13px 23px;
-    border-radius: 5px;
+    padding: 15px 25px;
+    border-radius: 6px;
     font-weight: bold;
+    font-size: 17px;
+    transition: .3s;
 }
 
 .btn-orange {
@@ -137,181 +120,300 @@ header {
     color: white;
 }
 
+.btn-orange:hover {
+    background: #e97412;
+    transform: translateY(-2px);
+}
+
 .btn-white {
     background: white;
     color: #101d35;
 }
 
-/* BOOKING FORM */
+.btn-white:hover {
+    background: #eeeeee;
+}
 
-.booking-section {
-    padding: 55px 0;
-    background: #f4f6fa;
+/* COMMON SECTION */
+
+.section {
+    padding: 70px 0;
 }
 
 .section-heading {
     text-align: center;
-    margin-bottom: 28px;
+    margin-bottom: 35px;
 }
 
 .section-heading h2 {
-    font-size: 30px;
+    font-size: 34px;
     color: #101d35;
+    line-height: 1.3;
 }
 
 .section-heading p {
     color: #687386;
-    margin-top: 7px;
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+/* BOOKING SECTION */
+
+.booking-section {
+    background: #f3f5f9;
+    padding: 70px 0;
 }
 
 .booking-form {
     max-width: 850px;
     margin: auto;
-    padding: 28px;
+    padding: 30px;
     background: white;
-    border-radius: 12px;
-    box-shadow: 0 5px 25px rgba(0,0,0,.07);
+    border-radius: 13px;
+    box-shadow: 0 6px 30px rgba(0,0,0,.07);
+
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 16px;
+    gap: 17px;
 }
 
 .booking-form input,
 .booking-form select,
 .booking-form textarea {
     width: 100%;
-    padding: 14px;
-    border: 1px solid #d8dce5;
-    border-radius: 5px;
+    padding: 16px;
+    border: 1px solid #dce1e9;
+    border-radius: 6px;
     font-size: 15px;
     font-family: inherit;
+    background: white;
+    outline: none;
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+    border-color: #ff8a24;
 }
 
 .booking-form textarea {
     grid-column: 1 / -1;
-    min-height: 95px;
+    min-height: 110px;
+    resize: vertical;
 }
 
 .booking-form button {
     grid-column: 1 / -1;
-    padding: 15px;
     border: none;
-    border-radius: 5px;
     background: #ff8a24;
     color: white;
-    font-size: 16px;
+    padding: 17px;
+    font-size: 17px;
     font-weight: bold;
+    border-radius: 6px;
     cursor: pointer;
+}
+
+.booking-form button:hover {
+    background: #e97412;
 }
 
 /* SERVICES */
 
 .services-section {
-    padding: 65px 0;
+    background: white;
 }
 
 .service-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
+    gap: 22px;
 }
 
 .service-card {
-    border: 1px solid #e6e9ef;
+    background: white;
+    border: 1px solid #e7eaf0;
     border-radius: 10px;
     overflow: hidden;
-    background: white;
     transition: .3s;
 }
 
 .service-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 25px rgba(0,0,0,.09);
+    box-shadow: 0 10px 25px rgba(0,0,0,.09);
 }
 
 .service-card img {
     width: 100%;
-    height: 175px;
+    height: 190px;
     object-fit: cover;
+    display: block;
 }
 
 .service-card h3 {
     color: #101d35;
-    padding: 14px 14px 5px;
     font-size: 19px;
+    padding: 16px 15px 5px;
 }
 
 .service-card p {
-    padding: 0 14px 18px;
     color: #687386;
     font-size: 14px;
+    padding: 0 15px 20px;
 }
 
-/* CONTENT */
+/* ABOUT CONTENT */
 
 .content-section {
-    padding: 60px 0;
-    background: #f4f6fa;
+    background: #f3f5f9;
 }
 
 .content-section h2 {
     color: #101d35;
-    margin-bottom: 16px;
-    font-size: 28px;
+    font-size: 29px;
+    margin-bottom: 18px;
+}
+
+.content-section h3 {
+    color: #101d35;
+    font-size: 22px;
+    margin: 30px 0 12px;
 }
 
 .content-section p {
-    margin-bottom: 15px;
     color: #586477;
+    font-size: 16px;
+    margin-bottom: 17px;
 }
 
 /* WHY CHOOSE US */
 
 .why-section {
-    padding: 60px 0;
+    background: white;
 }
 
 .features {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    gap: 22px;
 }
 
 .feature {
-    background: #f5f7fa;
-    padding: 25px;
-    border-radius: 9px;
+    background: #f3f5f9;
+    border-radius: 10px;
+    padding: 30px 22px;
     text-align: center;
+}
+
+.feature-icon {
+    font-size: 35px;
+    margin-bottom: 10px;
 }
 
 .feature h3 {
     color: #101d35;
+    margin-bottom: 10px;
+}
+
+.feature p {
+    color: #687386;
+    font-size: 14px;
+}
+
+/* HOW IT WORKS */
+
+.process-section {
+    background: #f3f5f9;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.process-card {
+    background: white;
+    padding: 28px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.process-number {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    background: #ff8a24;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.process-card h3 {
+    color: #101d35;
     margin-bottom: 8px;
+}
+
+.process-card p {
+    color: #687386;
+    font-size: 14px;
+}
+
+/* SERVICE AREAS */
+
+.areas-section {
+    background: white;
+    text-align: center;
+}
+
+.area-tags {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.area-tags span {
+    background: #f0f3f8;
+    padding: 10px 18px;
+    border-radius: 5px;
+    color: #263247;
+    font-size: 14px;
 }
 
 /* FAQ */
 
 .faq-section {
-    padding: 55px 0;
-    background: #f4f6fa;
+    background: #f3f5f9;
 }
 
-.faq-section details {
+.faq-list {
+    max-width: 850px;
+    margin: auto;
+}
+
+.faq-list details {
     background: white;
-    padding: 17px;
-    margin-bottom: 12px;
-    border-radius: 6px;
+    padding: 20px;
+    border-radius: 7px;
+    margin-bottom: 13px;
 }
 
-.faq-section summary {
-    font-weight: bold;
+.faq-list summary {
     cursor: pointer;
     color: #101d35;
+    font-size: 16px;
+    font-weight: bold;
 }
 
-.faq-section details p {
-    padding-top: 12px;
-    color: #657084;
+.faq-list details p {
+    padding-top: 14px;
+    color: #687386;
+    font-size: 15px;
 }
 
 /* FOOTER */
@@ -319,7 +421,7 @@ header {
 footer {
     background: #101d35;
     color: white;
-    padding: 50px 0 20px;
+    padding: 55px 0 20px;
 }
 
 .footer-grid {
@@ -330,44 +432,44 @@ footer {
 
 footer h3 {
     color: #ff9b36;
-    margin-bottom: 17px;
+    font-size: 20px;
+    margin-bottom: 20px;
 }
 
 footer p {
     color: #d1d8e3;
-    margin-bottom: 10px;
     font-size: 14px;
+    margin-bottom: 12px;
 }
 
 .footer-links a {
     display: block;
-    margin-bottom: 11px;
     color: #e1e5ed;
     font-size: 14px;
+    margin-bottom: 12px;
+    transition: .2s;
 }
 
 .footer-links a:hover {
     color: #ff9b36;
 }
 
-.copyright {
+.footer-disclaimer {
     border-top: 1px solid #33415a;
     margin-top: 35px;
-    padding-top: 20px;
+    padding-top: 22px;
     text-align: center;
-    color: #bfc8d7;
-    font-size: 13px;
 }
 
-.disclaimer {
+.footer-disclaimer p {
     font-size: 12px;
-    color: #c4cede;
-    margin-top: 15px;
+    color: #bfc8d7;
 }
 
-/* MOBILE */
+/* MOBILE RESPONSIVE */
 
-@media(max-width: 800px) {
+@media(max-width: 850px) {
+
     .service-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -375,20 +477,51 @@ footer p {
     .footer-grid {
         grid-template-columns: 1fr 1fr;
     }
+
 }
 
 @media(max-width: 550px) {
-    .header-inner {
-        flex-direction: column;
-    }
-
-    .logo-area {
-        width: 100%;
-        justify-content: center;
-    }
 
     .hero {
-        min-height: 440px;
+        min-height: 650px;
+        padding: 55px 0;
+        background-position: center;
+    }
+
+    .hero-content {
+        width: 92%;
+    }
+
+    .hero-logo {
+        width: 210px;
+        height: 100px;
+        margin-bottom: 27px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+        line-height: 1.19;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .hero-buttons {
+        gap: 12px;
+    }
+
+    .btn {
+        padding: 14px 19px;
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 50px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
     }
 
     .booking-form {
@@ -412,366 +545,666 @@ footer p {
 
     .service-card h3 {
         font-size: 15px;
+        padding: 12px 10px 5px;
     }
 
-    .features {
+    .service-card p {
+        font-size: 12px;
+        padding: 0 10px 14px;
+    }
+
+    .features,
+    .process-grid {
         grid-template-columns: 1fr;
     }
 
     .footer-grid {
         grid-template-columns: 1fr;
+        gap: 30px;
     }
 
-    .section-heading h2 {
-        font-size: 25px;
-    }
 }
 </style>
 </head>
 
 <body>
 
-<!-- HEADER -->
-
-<header>
-<div class="container header-inner">
-
-<div class="logo-area">
-    <img id="brandLogo"
-         src="images/logo.png"
-         alt="Kitchen Chimney Solution">
-
-    <div>
-        <h2 id="brandName">Kitchen Chimney Solution</h2>
-        <p>Independent Appliance Service</p>
-    </div>
-</div>
-
-<a class="header-call" href="tel:+918796284796">
-    Call Now
-</a>
-
-</div>
-</header>
-
-<!-- HERO -->
+<!-- HERO WITH DYNAMIC BRAND LOGO -->
 
 <section class="hero">
+
 <div class="container hero-content">
 
-<h1>
-    <span id="heroBrand">Kitchen Appliance</span>
-    Service & Repair
-    <br>in Ghaziabad & Noida
-</h1>
+    <img
+        id="brandLogo"
+        class="hero-logo"
+        src="images/logo.png"
+        alt="Kitchen Chimney Solution"
+    >
 
-<p>
-    Kitchen chimney, hob and gas stove cleaning,
-    inspection, installation and repair appointment assistance.
-</p>
+    <h1 id="heroHeading">
+        Kitchen Appliance
+        <span>Service & Repair</span>
+        in Ghaziabad & Noida
+    </h1>
 
-<div class="hero-buttons">
-    <a href="#booking" class="btn btn-orange">
-        Book Service
-    </a>
+    <p>
+        Kitchen chimney, hob and gas stove cleaning,
+        inspection, installation and repair appointment assistance.
+    </p>
 
-    <a href="tel:+918796284796" class="btn btn-white">
-        Call Now
-    </a>
-</div>
+    <div class="hero-buttons">
+
+        <a href="#booking" class="btn btn-orange">
+            Book Service
+        </a>
+
+        <a href="tel:+918796284796" class="btn btn-white">
+            Call Now
+        </a>
+
+    </div>
 
 </div>
 </section>
 
-<!-- BOOKING -->
 
-<section class="booking-section" id="booking">
+<!-- BOOKING FORM -->
+
+<section class="booking-section section" id="booking">
+
 <div class="container">
 
-<div class="section-heading">
-    <h2>Book Your Service</h2>
-    <p>Submit your details to request an appointment.</p>
-</div>
+    <div class="section-heading">
 
-<form class="booking-form" id="bookingForm">
+        <h2>Book Your Service</h2>
 
-<input type="text" id="customerName"
-       placeholder="Your Name" required>
+        <p>
+            Submit your details to request an appointment.
+        </p>
 
-<input type="tel" id="customerPhone"
-       placeholder="Mobile Number"
-       pattern="[0-9]{10}" maxlength="10" required>
+    </div>
 
-<select id="appliance" required>
-    <option value="">Select Appliance</option>
-    <option>Kitchen Chimney</option>
-    <option>Kitchen Hob</option>
-    <option>Gas Stove</option>
-</select>
+    <form class="booking-form" id="bookingForm">
 
-<select id="serviceType" required>
-    <option value="">Select Service</option>
-    <option>Cleaning</option>
-    <option>Repair</option>
-    <option>Installation</option>
-    <option>Inspection</option>
-</select>
+        <input
+            type="text"
+            id="customerName"
+            placeholder="Your Name"
+            required
+        >
 
-<input type="text" id="customerArea"
-       placeholder="Your Area / Location" required>
+        <input
+            type="tel"
+            id="customerPhone"
+            placeholder="Mobile Number"
+            pattern="[0-9]{10}"
+            maxlength="10"
+            required
+        >
 
-<textarea id="customerMessage"
-          placeholder="Describe your service requirement"></textarea>
+        <select id="appliance" required>
+            <option value="">Select Appliance</option>
+            <option>Kitchen Chimney</option>
+            <option>Kitchen Hob</option>
+            <option>Gas Stove</option>
+        </select>
 
-<button type="submit">
-    Send Booking Request on WhatsApp
-</button>
+        <select id="serviceType" required>
+            <option value="">Select Service</option>
+            <option>Cleaning</option>
+            <option>Repair</option>
+            <option>Installation</option>
+            <option>Inspection</option>
+        </select>
 
-</form>
+        <input
+            type="text"
+            id="customerArea"
+            placeholder="Your Area / Location"
+            required
+        >
+
+        <textarea
+            id="customerMessage"
+            placeholder="Describe your service requirement"
+        ></textarea>
+
+        <button type="submit">
+            Send Booking Request on WhatsApp
+        </button>
+
+    </form>
+
 </div>
 </section>
 
-<!-- SERVICES -->
 
-<section class="services-section">
+<!-- SERVICE CARDS -->
+
+<section class="services-section section">
+
 <div class="container">
 
-<div class="section-heading">
-    <h2>Our Services</h2>
-    <p>Kitchen appliance service and repair assistance.</p>
-</div>
+    <div class="section-heading">
 
-<div class="service-grid">
+        <h2>Our Kitchen Appliance Services</h2>
 
-<div class="service-card">
-    <img src="images/chimney.jpg"
-         alt="Kitchen chimney service">
-    <h3>Chimney Service</h3>
-    <p>Chimney inspection, cleaning, installation and repair assistance.</p>
-</div>
+        <p>
+            Service and repair appointment assistance
+            for kitchen appliances.
+        </p>
 
-<div class="service-card">
-    <img src="images/hob.jpg"
-         alt="Kitchen hob service">
-    <h3>Hob Service</h3>
-    <p>Kitchen hob inspection, maintenance and repair assistance.</p>
-</div>
+    </div>
 
-<div class="service-card">
-    <img src="images/gas-stove.jpg"
-         alt="Gas stove repair">
-    <h3>Gas Stove Service</h3>
-    <p>Gas stove inspection, maintenance and service assistance.</p>
-</div>
+    <div class="service-grid">
 
-<div class="service-card">
-    <img src="images/cleaning.jpg"
-         alt="Kitchen chimney cleaning">
-    <h3>Deep Cleaning</h3>
-    <p>Kitchen chimney cleaning and maintenance services.</p>
-</div>
+        <div class="service-card">
 
-</div>
+            <img
+                src="images/chimney.jpg"
+                alt="Kitchen chimney cleaning and repair"
+                loading="lazy"
+            >
+
+            <h3>Chimney Service</h3>
+
+            <p>
+                Kitchen chimney cleaning, inspection,
+                installation and repair assistance.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <img
+                src="images/hob.jpg"
+                alt="Kitchen hob service"
+                loading="lazy"
+            >
+
+            <h3>Hob Service</h3>
+
+            <p>
+                Kitchen hob inspection, maintenance
+                and repair assistance.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <img
+                src="images/gas-stove.jpg"
+                alt="Kitchen gas stove service"
+                loading="lazy"
+            >
+
+            <h3>Gas Stove Service</h3>
+
+            <p>
+                Gas stove inspection, maintenance
+                and service assistance.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <img
+                src="images/cleaning.jpg"
+                alt="Kitchen chimney deep cleaning"
+                loading="lazy"
+            >
+
+            <h3>Deep Cleaning</h3>
+
+            <p>
+                Kitchen chimney cleaning
+                and maintenance enquiries.
+            </p>
+
+        </div>
+
+    </div>
+
 </div>
 </section>
 
-<!-- CONTENT -->
 
-<section class="content-section">
+<!-- ABOUT CONTENT -->
+
+<section class="content-section section">
+
 <div class="container">
 
-<h2 id="contentHeading">
-    Kitchen Appliance Service & Repair in Ghaziabad & Noida
-</h2>
+    <h2>
+        Kitchen Appliance Service & Repair
+        in Ghaziabad and Noida
+    </h2>
 
-<p>
-    Kitchen Chimney Solution provides independent kitchen appliance
-    service and repair appointment assistance in Ghaziabad and Noida.
-    Our service enquiries cover kitchen chimneys, kitchen hobs and
-    gas stoves.
-</p>
+    <p>
+        Kitchen Chimney Solution provides independent
+        kitchen appliance service and repair appointment
+        assistance in Ghaziabad and Noida.
+    </p>
 
-<p>
-    Customers can contact us for cleaning, inspection, installation
-    and repair requirements. Service availability and final charges
-    are confirmed after discussing the appliance and its condition.
-</p>
+    <p>
+        Our service enquiries cover kitchen chimneys,
+        kitchen hobs and gas stoves. Customers can contact
+        us for cleaning, inspection, installation and
+        repair requirements.
+    </p>
 
-<p>
-    We aim to make service booking simple through phone and WhatsApp.
-    Share your appliance details and location to request an appointment.
-</p>
+    <p>
+        Service availability and final charges are
+        discussed before confirming an appointment.
+        The nature of the issue and the appliance
+        condition may affect the service requirement.
+    </p>
 
-<h2>Service Areas</h2>
+    <h3>Kitchen Chimney Cleaning and Repair</h3>
 
-<p>
-    Ghaziabad, Indirapuram, Vaishali, Vasundhara, Kaushambi,
-    Raj Nagar, Raj Nagar Extension, Kavi Nagar, Shastri Nagar,
-    Sahibabad, Mohan Nagar, Crossings Republik, Chipiyana Khurd
-    and Noida.
-</p>
+    <p>
+        Kitchen chimneys require regular cleaning and
+        maintenance. Customers can enquire about filter
+        cleaning, inspection, installation and repair
+        assistance according to their appliance needs.
+    </p>
+
+    <h3>Kitchen Hob and Gas Stove Service</h3>
+
+    <p>
+        We accept enquiries for kitchen hob and gas stove
+        inspection, maintenance and repair appointment
+        assistance. Share the appliance details and
+        location to discuss available service options.
+    </p>
+
+    <h3>Our Service Locations</h3>
+
+    <p>
+        Service enquiries are accepted from Ghaziabad,
+        Noida and nearby listed localities.
+    </p>
 
 </div>
 </section>
+
 
 <!-- WHY CHOOSE US -->
 
-<section class="why-section">
+<section class="why-section section">
+
 <div class="container">
 
-<div class="section-heading">
-    <h2>Why Choose Us?</h2>
-    <p>Simple and transparent service appointment assistance.</p>
-</div>
+    <div class="section-heading">
 
-<div class="features">
+        <h2>Why Choose Us?</h2>
 
-<div class="feature">
-    <h3>Easy Booking</h3>
-    <p>Request an appointment through phone or WhatsApp.</p>
-</div>
+        <p>
+            Simple and transparent appointment assistance.
+        </p>
 
-<div class="feature">
-    <h3>Service Information</h3>
-    <p>Discuss appliance issues and service requirements before booking.</p>
-</div>
+    </div>
 
-<div class="feature">
-    <h3>Local Service Areas</h3>
-    <p>Service enquiries for Ghaziabad and Noida locations.</p>
-</div>
+    <div class="features">
 
-</div>
+        <div class="feature">
+
+            <div class="feature-icon">📞</div>
+
+            <h3>Easy Booking</h3>
+
+            <p>
+                Request a service appointment through
+                phone or WhatsApp.
+            </p>
+
+        </div>
+
+        <div class="feature">
+
+            <div class="feature-icon">🔧</div>
+
+            <h3>Service Assistance</h3>
+
+            <p>
+                Discuss your appliance issues and
+                service requirements.
+            </p>
+
+        </div>
+
+        <div class="feature">
+
+            <div class="feature-icon">📍</div>
+
+            <h3>Local Service Areas</h3>
+
+            <p>
+                Enquiry assistance for Ghaziabad
+                and Noida locations.
+            </p>
+
+        </div>
+
+    </div>
+
 </div>
 </section>
+
+
+<!-- HOW IT WORKS -->
+
+<section class="process-section section">
+
+<div class="container">
+
+    <div class="section-heading">
+
+        <h2>How It Works</h2>
+
+        <p>
+            Three simple steps to request an appointment.
+        </p>
+
+    </div>
+
+    <div class="process-grid">
+
+        <div class="process-card">
+
+            <div class="process-number">1</div>
+
+            <h3>Submit Enquiry</h3>
+
+            <p>
+                Fill out the booking form
+                with your contact details.
+            </p>
+
+        </div>
+
+        <div class="process-card">
+
+            <div class="process-number">2</div>
+
+            <h3>Discuss Requirement</h3>
+
+            <p>
+                Share appliance details,
+                location and service needs.
+            </p>
+
+        </div>
+
+        <div class="process-card">
+
+            <div class="process-number">3</div>
+
+            <h3>Appointment</h3>
+
+            <p>
+                Confirm service availability
+                and appointment details.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+
+<!-- SERVICE AREAS -->
+
+<section class="areas-section section">
+
+<div class="container">
+
+    <div class="section-heading">
+
+        <h2>Our Service Areas</h2>
+
+        <p>
+            Ghaziabad, Noida and nearby locations.
+        </p>
+
+    </div>
+
+    <div class="area-tags">
+
+        <span>Ghaziabad</span>
+        <span>Indirapuram</span>
+        <span>Vaishali</span>
+        <span>Vasundhara</span>
+        <span>Kaushambi</span>
+        <span>Raj Nagar</span>
+        <span>Raj Nagar Extension</span>
+        <span>Kavi Nagar</span>
+        <span>Shastri Nagar</span>
+        <span>Sahibabad</span>
+        <span>Mohan Nagar</span>
+        <span>Crossings Republik</span>
+        <span>Chipiyana Khurd</span>
+        <span>Noida</span>
+
+    </div>
+
+</div>
+</section>
+
 
 <!-- FAQ -->
 
-<section class="faq-section">
+<section class="faq-section section">
+
 <div class="container">
 
-<div class="section-heading">
-    <h2>Frequently Asked Questions</h2>
-</div>
+    <div class="section-heading">
 
-<details>
-    <summary>Which appliances can I book for?</summary>
-    <p>Kitchen chimneys, kitchen hobs and gas stoves.</p>
-</details>
+        <h2>Frequently Asked Questions</h2>
 
-<details>
-    <summary>Do you provide chimney cleaning?</summary>
-    <p>You can contact us to enquire about chimney cleaning availability.</p>
-</details>
+        <p>
+            Common questions about our service enquiries.
+        </p>
 
-<details>
-    <summary>Which locations do you cover?</summary>
-    <p>Ghaziabad and Noida service areas.</p>
-</details>
+    </div>
 
-<details>
-    <summary>How can I book an appointment?</summary>
-    <p>Use the booking form or call the contact number.</p>
-</details>
+    <div class="faq-list">
+
+        <details>
+            <summary>
+                Which kitchen appliances can I enquire about?
+            </summary>
+
+            <p>
+                You can enquire about kitchen chimneys,
+                kitchen hobs and gas stoves.
+            </p>
+        </details>
+
+        <details>
+            <summary>
+                Do you accept chimney cleaning enquiries?
+            </summary>
+
+            <p>
+                Yes, you can contact us regarding
+                kitchen chimney cleaning and maintenance.
+            </p>
+        </details>
+
+        <details>
+            <summary>
+                Which locations do you cover?
+            </summary>
+
+            <p>
+                We accept enquiries from Ghaziabad,
+                Noida and listed nearby localities.
+            </p>
+        </details>
+
+        <details>
+            <summary>
+                How can I request an appointment?
+            </summary>
+
+            <p>
+                You can submit the booking form
+                or contact us by phone.
+            </p>
+        </details>
+
+        <details>
+            <summary>
+                How are service charges determined?
+            </summary>
+
+            <p>
+                Charges depend on the appliance,
+                service requirement and inspection.
+                Applicable charges are discussed
+                before confirming the service.
+            </p>
+        </details>
+
+    </div>
 
 </div>
 </section>
+
 
 <!-- FOOTER -->
 
 <footer>
+
 <div class="container">
 
-<div class="footer-grid">
+    <div class="footer-grid">
 
-<div>
-    <h3 id="footerBrand">Kitchen Chimney Solution</h3>
+        <div>
 
-    <p>
-        Independent kitchen appliance service and repair
-        appointment assistance in Ghaziabad and Noida.
-    </p>
+            <h3>Kitchen Chimney Solution</h3>
 
-    <p>Phone: +91 8796284796</p>
-    <p>Email: kitchenchimneysolution@gmail.com</p>
+            <p>
+                Independent kitchen appliance service
+                and repair appointment assistance.
+            </p>
 
-    <p>
-        328, Village Chipiyana Khurd Urf Tigri,
-        Street No. 6, Gol Chakkar,
-        Ghaziabad, UP 201009.
-    </p>
-</div>
+            <p>
+                Phone: +91 8796284796
+            </p>
 
-<div>
-    <h3>Brand Services</h3>
+            <p>
+                Email: kitchenchimneysolution@gmail.com
+            </p>
 
-    <div class="footer-links">
+            <p>
+                328, Village Chipiyana Khurd Urf Tigri,
+                Street No. 6, Gol Chakkar,
+                Ghaziabad, UP 201009.
+            </p>
 
-        <a href="?brand=hafele">
-            Häfele Appliance Service & Repair
-        </a>
+        </div>
 
-        <a href="?brand=siemens">
-            Siemens Appliance Service & Repair
-        </a>
 
-        <a href="?brand=kaff">
-            Kaff Appliance Service & Repair
-        </a>
+        <div>
 
-        <a href="?brand=cata">
-            Cata Appliance Service & Repair
-        </a>
+            <h3>Brand Services</h3>
 
-        <a href="?brand=faber">
-            Faber Appliance Service & Repair
-        </a>
+            <div class="footer-links">
 
-        <a href="?brand=elica">
-            Elica Appliance Service & Repair
-        </a>
+                <a href="?brand=hafele">
+                    Häfele Appliance Service & Repair
+                </a>
+
+                <a href="?brand=siemens">
+                    Siemens Appliance Service & Repair
+                </a>
+
+                <a href="?brand=kaff">
+                    KAFF Appliance Service & Repair
+                </a>
+
+                <a href="?brand=cata">
+                    Cata Appliance Service & Repair
+                </a>
+
+                <a href="?brand=faber">
+                    Faber Appliance Service & Repair
+                </a>
+
+                <a href="?brand=elica">
+                    Elica Appliance Service & Repair
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div>
+
+            <h3>Quick Links</h3>
+
+            <div class="footer-links">
+
+                <a href="./">Home</a>
+
+                <a href="#booking">Book Service</a>
+
+                <a href="contact.html">Contact Us</a>
+
+                <a href="privacy-policy.html">
+                    Privacy Policy
+                </a>
+
+                <a href="terms-and-conditions.html">
+                    Terms & Conditions
+                </a>
+
+            </div>
+
+        </div>
 
     </div>
-</div>
 
-<div>
-    <h3>Quick Links</h3>
 
-    <div class="footer-links">
-        <a href="./">Home</a>
-        <a href="#booking">Book Service</a>
-        <a href="contact.html">Contact Us</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms-and-conditions.html">Terms & Conditions</a>
+    <div class="footer-disclaimer">
+
+        <p>
+            © <span id="year"></span>
+            Kitchen Chimney Solution.
+            All Rights Reserved.
+        </p>
+
+        <p>
+            Independent service provider.
+            Not affiliated with or endorsed by
+            the appliance manufacturers.
+            All brand names and logos belong
+            to their respective owners.
+        </p>
+
     </div>
-</div>
 
 </div>
 
-<div class="copyright">
-    © <span id="year"></span> Kitchen Chimney Solution.
-    All Rights Reserved.
-
-    <p class="disclaimer" id="brandDisclaimer">
-        Independent service provider. Not affiliated with or
-        endorsed by any appliance manufacturer.
-        Brand names and logos belong to their respective owners.
-    </p>
-</div>
-
-</div>
 </footer>
 
-<!-- JAVASCRIPT DYNAMIC BRAND LOGIC -->
+
+<!-- JAVASCRIPT -->
 
 <script>
 
-/*
-  Only these brand elements change:
-  1. Logo
-  2. Page title
-  3. Brand name
-*/
+/* ==================================
+   SIX BRAND DYNAMIC SYSTEM
+================================== */
 
 const brands = {
 
@@ -782,12 +1215,12 @@ const brands = {
 
     siemens: {
         name: "Siemens",
-        logo: "images/siemens.png"
+        logo: "images/siemens.webp"
     },
 
     kaff: {
-        name: "Kaff",
-        logo: "images/kaff.png"
+        name: "KAFF",
+        logo: "images/kaff.webp"
     },
 
     cata: {
@@ -802,107 +1235,168 @@ const brands = {
 
     elica: {
         name: "Elica",
-        logo: "images/elica.png"
+        logo: "images/elica.jpg"
     }
 
 };
 
-// Read brand from URL
 
-const params = new URLSearchParams(window.location.search);
+/* READ URL BRAND */
 
-const selectedBrand = params.get("brand");
+const params = new URLSearchParams(
+    window.location.search
+);
 
-const brand = selectedBrand
-    ? brands[selectedBrand.toLowerCase()]
-    : null;
+const selectedBrand = (
+    params.get("brand") || ""
+).toLowerCase();
 
-// Change only brand logo, name and title
+const brand = brands[selectedBrand] || null;
+
+
+/* DYNAMIC BRAND LOGO, H1 AND TITLE */
+
+const logoElement =
+    document.getElementById("brandLogo");
+
+const headingElement =
+    document.getElementById("heroHeading");
+
 
 if (brand) {
 
-    document.getElementById("brandLogo").src = brand.logo;
+    // Change logo
 
-    document.getElementById("brandLogo").alt =
-        brand.name + " appliance service enquiry";
+    logoElement.src = brand.logo;
 
-    document.getElementById("brandName").textContent =
-        brand.name;
+    logoElement.alt =
+        brand.name + " logo";
 
-    document.getElementById("heroBrand").textContent =
-        brand.name + " Appliance";
 
-    document.getElementById("footerBrand").textContent =
-        brand.name + " Appliance Service";
+    // Change H1
+
+    headingElement.textContent =
+        brand.name +
+        " Appliance Service & Repair in Ghaziabad & Noida";
+
+
+    // Change browser title
 
     document.title =
         brand.name +
         " Appliance Service & Repair in Ghaziabad & Noida";
 
-    document.querySelector('meta[name="description"]').content =
-        "Independent " + brand.name +
-        " appliance service and repair appointment assistance for chimney, hob and gas stove in Ghaziabad and Noida.";
+
+    // Change meta description
+
+    document.querySelector(
+        'meta[name="description"]'
+    ).content =
+        "Independent " +
+        brand.name +
+        " appliance service and repair appointment assistance in Ghaziabad and Noida.";
 
 } else {
 
-    document.getElementById("brandLogo").src = "images/logo.png";
+    // Default home page
+
+    logoElement.src = "images/logo.png";
+
+    logoElement.alt =
+        "Kitchen Chimney Solution";
+
+    headingElement.innerHTML =
+        'Kitchen Appliance <span>Service & Repair</span> in Ghaziabad & Noida';
 
     document.title =
         "Kitchen Appliance Service & Repair in Ghaziabad & Noida";
 
 }
 
-// WhatsApp booking
 
-document.getElementById("bookingForm").addEventListener(
-    "submit",
-    function(event) {
+/* LOGO FALLBACK */
 
-        event.preventDefault();
+logoElement.addEventListener("error", function() {
 
-        const name =
-            document.getElementById("customerName").value.trim();
+    this.onerror = null;
 
-        const phone =
-            document.getElementById("customerPhone").value.trim();
+    this.src = "images/logo.png";
 
-        const appliance =
-            document.getElementById("appliance").value;
+});
 
-        const service =
-            document.getElementById("serviceType").value;
 
-        const area =
-            document.getElementById("customerArea").value.trim();
+/* WHATSAPP BOOKING FORM */
 
-        const message =
-            document.getElementById("customerMessage").value.trim();
+document.getElementById("bookingForm")
+.addEventListener("submit", function(event) {
 
-        const selectedName = brand ? brand.name : "General enquiry";
+    event.preventDefault();
 
-        const whatsappMessage =
-            "Kitchen Chimney Solution - Service Request\n\n" +
-            "Brand: " + selectedName + "\n" +
-            "Name: " + name + "\n" +
-            "Mobile: " + phone + "\n" +
-            "Appliance: " + appliance + "\n" +
-            "Service: " + service + "\n" +
-            "Location: " + area + "\n" +
-            "Message: " + message;
+    const name =
+        document.getElementById("customerName")
+        .value.trim();
 
-        const whatsappURL =
-            "https://wa.me/918796284796?text=" +
-            encodeURIComponent(whatsappMessage);
+    const phone =
+        document.getElementById("customerPhone")
+        .value.trim();
 
-        window.open(whatsappURL, "_blank");
+    const appliance =
+        document.getElementById("appliance")
+        .value;
 
-    }
-);
+    const service =
+        document.getElementById("serviceType")
+        .value;
 
-// Current year
+    const area =
+        document.getElementById("customerArea")
+        .value.trim();
+
+    const message =
+        document.getElementById("customerMessage")
+        .value.trim();
+
+
+    const selectedBrandName =
+        brand ? brand.name : "Not specified";
+
+
+    const whatsappMessage =
+
+        "Kitchen Chimney Solution - Booking Request\n\n" +
+
+        "Brand: " + selectedBrandName + "\n" +
+
+        "Name: " + name + "\n" +
+
+        "Mobile: " + phone + "\n" +
+
+        "Appliance: " + appliance + "\n" +
+
+        "Service: " + service + "\n" +
+
+        "Location: " + area + "\n" +
+
+        "Message: " + message;
+
+
+    const whatsappURL =
+
+        "https://wa.me/918796284796?text=" +
+
+        encodeURIComponent(whatsappMessage);
+
+
+    window.open(whatsappURL, "_blank");
+
+});
+
+
+/* CURRENT YEAR */
 
 document.getElementById("year").textContent =
     new Date().getFullYear();
+
 
 </script>
 
