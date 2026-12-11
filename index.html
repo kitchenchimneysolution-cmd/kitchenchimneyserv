@@ -573,51 +573,8 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
  </div>
 </footer>
 
-<!-- EXTERNAL JAVASCRIPT -->
-<script src="brand-logic.js"></script>
-
-<script>
-document.getElementById("bookingForm").addEventListener("submit", function(event) {
- event.preventDefault();
-
- const name = document.getElementById("customerName").value.trim();
- const phone = document.getElementById("customerPhone").value.trim();
- const appliance = document.getElementById("appliance").value;
- const service = document.getElementById("serviceType").value;
- const area = document.getElementById("customerArea").value.trim();
- const message = document.getElementById("customerMessage").value.trim();
-
- const params = new URLSearchParams(window.location.search);
- const brandNames = {
-  hafele:"Häfele",
-  siemens:"Siemens",
-  kaff:"KAFF",
-  cata:"Cata",
-  faber:"Faber",
-  elica:"Elica"
- };
-
- const selectedBrand =
-  brandNames[(params.get("brand") || "").toLowerCase()] || "Not specified";
-
- const whatsappMessage =
-  "Kitchen Chimney Solution - Booking Request\n\n" +
-  "Brand: " + selectedBrand + "\n" +
-  "Name: " + name + "\n" +
-  "Mobile: " + phone + "\n" +
-  "Appliance: " + appliance + "\n" +
-  "Service: " + service + "\n" +
-  "Location: " + area + "\n" +
-  "Message: " + message;
-
- const whatsappURL =
-  "https://wa.me/918796284796?text=" + encodeURIComponent(whatsappMessage);
-
- window.open(whatsappURL, "_blank", "noopener");
-});
-
-document.getElementById("year").textContent = new Date().getFullYear();
-</script>
+<!-- CONNECTED EXTERNAL JAVASCRIPT -->
+<script src="brand-logic.js?v=2"></script>
 
 </body>
 </html>
