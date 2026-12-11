@@ -8,37 +8,37 @@
 const brands = {
     hafele: {
         name: "Häfele",
-        title: "Independent Häfele Appliance Service & Repair in Ghaziabad & Noida",
+        title: "Häfele Appliance Service & Repair in Ghaziabad & Noida",
         logo: "images/hafele.jpg"
     },
 
     siemens: {
         name: "Siemens",
-        title: "Independent Siemens Appliance Service & Repair in Ghaziabad & Noida",
+        title: "Siemens Appliance Service & Repair in Ghaziabad & Noida",
         logo: "images/siemens.jpg"
     },
 
     kaff: {
         name: "KAFF",
-        title: "Independent KAFF Appliance Service & Repair in Ghaziabad & Noida",
+        title: "KAFF Appliance Service & Repair in Ghaziabad & Noida",
         logo: "images/kaff.jpg"
     },
 
     cata: {
         name: "Cata",
-        title: "Independent Cata Appliance Service & Repair in Ghaziabad & Noida",
+        title: "Cata Appliance Service & Repair in Ghaziabad & Noida",
         logo: "images/cata.jpg"
     },
 
     faber: {
         name: "Faber",
-        title: "Independent Faber Appliance Service & Repair in Ghaziabad & Noida",
+        title: "Faber Appliance Service & Repair in Ghaziabad & Noida",
         logo: "images/faber.jpg"
     },
 
     elica: {
         name: "Elica",
-        title: "Independent Elica Appliance Service & Repair in Ghaziabad & Noida",
+        title: "Elica Appliance Service & Repair in Ghaziabad & Noida",
         logo: "images/elica.jpg"
     }
 };
@@ -72,7 +72,7 @@ function displayBrand(brandKey) {
     if (heading) {
 
         const brandText = document.createTextNode(
-            "Independent " + selected.name + " Appliance "
+            selected.name + " Appliance "
         );
 
         const highlightedText = document.createElement("span");
@@ -105,7 +105,7 @@ function displayBrand(brandKey) {
     if (description) {
 
         description.content =
-            "Independent service provider offering " +
+            "Service provider offering " +
             selected.name +
             " kitchen appliance inspection, cleaning, repair and appointment assistance in Ghaziabad and Noida. Not affiliated with or endorsed by the manufacturer.";
     }
