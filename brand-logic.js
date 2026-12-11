@@ -2,103 +2,203 @@
 /* =========================================
    KITCHEN CHIMNEY SOLUTION
    SIX BRAND DYNAMIC WEBSITE SYSTEM
+   API CONNECTION: /api/track
 ========================================= */
 
 const brands = {
     hafele: {
         name: "Häfele",
-        title: "Häfele Appliance Service & Repair in Ghaziabad & Noida",
+        title: "Independent Häfele Appliance Service & Repair in Ghaziabad & Noida",
         logo: "images/hafele.jpg"
     },
 
     siemens: {
         name: "Siemens",
-        title: "Siemens Appliance Service & Repair in Ghaziabad & Noida",
+        title: "Independent Siemens Appliance Service & Repair in Ghaziabad & Noida",
         logo: "images/siemens.jpg"
     },
 
     kaff: {
         name: "KAFF",
-        title: "KAFF Appliance Service & Repair in Ghaziabad & Noida",
+        title: "Independent KAFF Appliance Service & Repair in Ghaziabad & Noida",
         logo: "images/kaff.jpg"
     },
 
     cata: {
         name: "Cata",
-        title: "Cata Appliance Service & Repair in Ghaziabad & Noida",
+        title: "Independent Cata Appliance Service & Repair in Ghaziabad & Noida",
         logo: "images/cata.jpg"
     },
 
     faber: {
         name: "Faber",
-        title: "Faber Appliance Service & Repair in Ghaziabad & Noida",
+        title: "Independent Faber Appliance Service & Repair in Ghaziabad & Noida",
         logo: "images/faber.jpg"
     },
 
     elica: {
         name: "Elica",
-        title: "Elica Appliance Service & Repair in Ghaziabad & Noida",
+        title: "Independent Elica Appliance Service & Repair in Ghaziabad & Noida",
         logo: "images/elica.jpg"
     }
 };
 
-
-/* =========================================
-   READ BRAND FROM URL
-========================================= */
-
-const params = new URLSearchParams(window.location.search);
-
-const selectedBrand = (
-    params.get("brand") || ""
-).toLowerCase();
-
-const brand = brands[selectedBrand] || null;
+let activeBrand = null;
 
 
 /* =========================================
-   DYNAMIC BRAND DISPLAY
+   UPDATE BRAND CONTENT
 ========================================= */
 
-const logo = document.getElementById("brandLogo");
-const heading = document.getElementById("heroHeading");
+function displayBrand(brandKey) {
 
-const description = document.querySelector(
-    'meta[name="description"]'
-);
+    const selected = brands[brandKey];
 
-if (brand) {
+    if (!selected) return;
 
-    document.title = brand.title;
+    activeBrand = selected;
 
+    const logo = document.getElementById("brandLogo");
+    const heading = document.getElementById("heroHeading");
+
+    const description = document.querySelector(
+        'meta[name="description"]'
+    );
+
+    // Browser title
+    document.title = selected.title;
+
+    // Hero heading
     if (heading) {
-        heading.textContent = brand.title;
+
+        const brandText = document.createTextNode(
+            "Independent " + selected.name + " Appliance "
+        );
+
+        const highlightedText = document.createElement("span");
+        highlightedText.textContent = "Service & Repair";
+
+        const locationText = document.createTextNode(
+            " in Ghaziabad & Noida"
+        );
+
+        heading.replaceChildren(
+            brandText,
+            highlightedText,
+            locationText
+        );
     }
 
+    // Brand logo
     if (logo) {
-
-        logo.style.display = "block";
 
         logo.onerror = function () {
             this.style.display = "none";
         };
 
-        logo.src = brand.logo;
-        logo.alt = brand.name + " logo";
+        logo.src = selected.logo;
+        logo.alt = selected.name + " logo";
+        logo.style.display = "block";
     }
 
+    // Meta description
     if (description) {
+
         description.content =
-            "Independent " + brand.name +
-            " appliance service and repair appointment assistance in Ghaziabad and Noida.";
+            "Independent service provider offering " +
+            selected.name +
+            " kitchen appliance inspection, cleaning, repair and appointment assistance in Ghaziabad and Noida. Not affiliated with or endorsed by the manufacturer.";
     }
 
-} else {
+}
 
-    /* DEFAULT HOME PAGE */
 
-    if (logo) {
-        logo.style.display = "none";
+/* =========================================
+   IDENTIFY BRAND THROUGH API
+========================================= */
+
+async function initializeBrand() {
+
+    const params = new URLSearchParams(
+        window.location.search
+    );
+
+    const urlBrand = (
+        params.get("brand") || ""
+    ).toLowerCase().trim();
+
+    const keyword = (
+        params.get("keyword") || ""
+    ).trim();
+
+    /*
+       PRIORITY 1:
+       EXISTING FOOTER BRAND LINKS
+    */
+
+    if (brands[urlBrand]) {
+
+        displayBrand(urlBrand);
+        return;
+    }
+
+    /*
+       PRIORITY 2:
+       GOOGLE ADS KEYWORD PARAMETER
+    */
+
+    if (!keyword) {
+        return;
+    }
+
+    try {
+
+        const apiURL =
+            "/api/track?keyword=" +
+            encodeURIComponent(keyword);
+
+        const response = await fetch(apiURL, {
+            method: "GET",
+            cache: "no-store"
+        });
+
+        if (!response.ok) {
+
+            throw new Error(
+                "API request failed: " + response.status
+            );
+
+        }
+
+        const data = await response.json();
+
+        if (
+            data.success === true &&
+            brands[data.brand]
+        ) {
+
+            displayBrand(data.brand);
+
+            console.log(
+                "Brand identified:",
+                data.brand
+            );
+
+        } else {
+
+            console.log(
+                "No matching brand found. General homepage displayed."
+            );
+
+        }
+
+    } catch (error) {
+
+        console.error(
+            "Brand API connection error:",
+            error
+        );
+
     }
 
 }
@@ -116,26 +216,32 @@ if (bookingForm) {
 
         event.preventDefault();
 
-        const name = document.getElementById("customerName")
+        const name = document
+            .getElementById("customerName")
             .value.trim();
 
-        const phone = document.getElementById("customerPhone")
+        const phone = document
+            .getElementById("customerPhone")
             .value.trim();
 
-        const appliance = document.getElementById("appliance")
+        const appliance = document
+            .getElementById("appliance")
             .value;
 
-        const service = document.getElementById("serviceType")
+        const service = document
+            .getElementById("serviceType")
             .value;
 
-        const area = document.getElementById("customerArea")
+        const area = document
+            .getElementById("customerArea")
             .value.trim();
 
-        const message = document.getElementById("customerMessage")
+        const message = document
+            .getElementById("customerMessage")
             .value.trim();
 
-        const selectedBrandName = brand
-            ? brand.name
+        const selectedBrandName = activeBrand
+            ? activeBrand.name
             : "Not specified";
 
         const whatsappMessage =
@@ -152,7 +258,11 @@ if (bookingForm) {
             "https://wa.me/918796284796?text=" +
             encodeURIComponent(whatsappMessage);
 
-        window.open(whatsappURL, "_blank");
+        window.open(
+            whatsappURL,
+            "_blank",
+            "noopener,noreferrer"
+        );
 
     });
 
@@ -160,11 +270,21 @@ if (bookingForm) {
 
 
 /* =========================================
-   AUTOMATIC COPYRIGHT YEAR
+   COPYRIGHT YEAR
 ========================================= */
 
 const yearElement = document.getElementById("year");
 
 if (yearElement) {
-    yearElement.textContent = new Date().getFullYear();
+
+    yearElement.textContent =
+        new Date().getFullYear();
+
 }
+
+
+/* =========================================
+   START DYNAMIC WEBSITE
+========================================= */
+
+initializeBrand();
