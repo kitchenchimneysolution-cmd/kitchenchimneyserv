@@ -177,39 +177,38 @@ a{text-decoration:none;color:inherit}
 }
 .booking-form button:hover{background:#e97412}
 
-/* FIVE PHOTO SERVICE SECTION */
+/* FIVE FULL-WIDTH PHOTOS */
 .services-section{background:#fff}
 .service-grid{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:22px;
+ display:flex;
+ flex-direction:column;
+ gap:40px;
 }
 .service-card{
+ width:100%;
  background:#fff;
- border:1px solid #e7eaf0;
- border-radius:10px;
  overflow:hidden;
- transition:.3s
-}
-.service-card:hover{
- transform:translateY(-5px);
- box-shadow:0 10px 25px rgba(0,0,0,.09)
+ border-bottom:1px solid #e7eaf0;
+ padding-bottom:30px;
 }
 .service-card img{
  width:100%;
- height:210px;
+ height:auto;
+ aspect-ratio:16/9;
  object-fit:cover;
- display:block
+ display:block;
+ border-radius:8px;
 }
 .service-card h3{
  color:#101d35;
- font-size:19px;
- padding:16px 15px 5px
+ font-size:25px;
+ padding:18px 0 7px;
 }
 .service-card p{
  color:#687386;
- font-size:14px;
- padding:0 15px 20px
+ font-size:16px;
+ padding:0;
+ max-width:900px;
 }
 
 /* CONTENT */
@@ -313,7 +312,6 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
 
 /* RESPONSIVE */
 @media(max-width:850px){
- .service-grid{grid-template-columns:repeat(2,1fr)}
  .footer-grid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:550px){
@@ -333,10 +331,10 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
  .section-heading h2{font-size:27px}
  .booking-form{grid-template-columns:1fr;padding:20px}
  .booking-form textarea,.booking-form button{grid-column:auto}
- .service-grid{grid-template-columns:1fr 1fr;gap:12px}
- .service-card img{height:135px}
- .service-card h3{font-size:15px;padding:12px 10px 5px}
- .service-card p{font-size:12px;padding:0 10px 14px}
+ .service-grid{gap:30px}
+ .service-card img{aspect-ratio:4/3}
+ .service-card h3{font-size:21px;padding:14px 0 6px}
+ .service-card p{font-size:14px}
  .features,.process-grid{grid-template-columns:1fr}
  .footer-grid{grid-template-columns:1fr;gap:30px}
  .floating-call{width:64px;height:64px;right:16px;bottom:20px}
@@ -431,7 +429,7 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
  </div>
 </section>
 
-<!-- FIVE PHOTO DESCRIPTIONS -->
+<!-- FIVE FULL-WIDTH PHOTO DESCRIPTIONS -->
 <section class="services-section section">
  <div class="container">
 
