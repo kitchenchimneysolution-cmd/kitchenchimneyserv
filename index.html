@@ -211,6 +211,47 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
 }
 .footer-disclaimer p{font-size:12px;color:#bfc8d7}
 
+/* INDEPENDENT SERVICE DISCLAIMER */
+.independent-disclaimer{
+ margin-top:18px;
+ padding:15px;
+ border-top:1px solid #33415a;
+ text-align:center;
+ color:#d1d8e3;
+ font-size:13px;
+ line-height:1.7;
+}
+
+/* FLOATING CALL BUTTON */
+.floating-call{
+ position:fixed;
+ right:20px;
+ bottom:25px;
+ width:68px;
+ height:68px;
+ background:#16b957;
+ color:#fff;
+ border-radius:50%;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-size:34px;
+ box-shadow:0 5px 18px rgba(0,0,0,.3);
+ z-index:9999;
+ animation:callShake 1.5s infinite;
+}
+.floating-call svg{
+ width:34px;
+ height:34px;
+ fill:currentColor;
+}
+@keyframes callShake{
+ 0%,100%{transform:rotate(0deg) scale(1)}
+ 10%,30%,50%,70%{transform:rotate(-10deg) scale(1.06)}
+ 20%,40%,60%,80%{transform:rotate(10deg) scale(1.06)}
+ 90%{transform:rotate(0deg) scale(1)}
+}
+
 /* RESPONSIVE */
 @media(max-width:850px){
  .service-grid{grid-template-columns:repeat(2,1fr)}
@@ -239,6 +280,7 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
  .service-card p{font-size:12px;padding:0 10px 14px}
  .features,.process-grid{grid-template-columns:1fr}
  .footer-grid{grid-template-columns:1fr;gap:30px}
+ .floating-call{width:64px;height:64px;right:16px;bottom:20px}
 }
 </style>
 </head>
@@ -365,7 +407,7 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
   <h2>Kitchen Appliance Service & Repair in Ghaziabad and Noida</h2>
 
   <p>
-   Kitchen Chimney Care is a service provider
+   Kitchen Chimney Care is an independent service provider
    offering kitchen appliance service and repair appointment
    assistance in Ghaziabad and Noida.
   </p>
@@ -549,7 +591,7 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
 
    <div>
     <h3>Kitchen Chimney Care</h3>
-    <p>Kitchen appliance service and repair appointment assistance.</p>
+    <p>Independent kitchen appliance service and repair appointment assistance.</p>
     <p>Phone: <a href="tel:+918796284796">+91 8796284796</a></p>
     <p>Email: <a href="mailto:ghaziabadchimneyservice@gmail.com">ghaziabadchimneyservice@gmail.com</a></p>
     <p>
@@ -589,14 +631,29 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
     Kitchen Chimney Care. All Rights Reserved.
    </p>
    <p>
-    Not affiliated with or endorsed by
-    the appliance manufacturers. All brand names and logos belong
-    to their respective owners.
+    All brand names and logos belong to their respective owners.
    </p>
+  </div>
+
+  <div class="independent-disclaimer">
+   Kitchen Chimney Care is an independent service provider.
+   We are not an authorised service centre, agent, partner or
+   representative of Häfele, Siemens, KAFF, Cata, Faber, Elica
+   or any other appliance manufacturer. We are not affiliated
+   with or endorsed by these manufacturers. All trademarks
+   and brand names belong to their respective owners.
   </div>
 
  </div>
 </footer>
+
+<!-- FLOATING CALL ICON -->
+<a href="tel:+918796284796" class="floating-call"
+   aria-label="Call Kitchen Chimney Care">
+ <svg viewBox="0 0 24 24" aria-hidden="true">
+  <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.56 3.58.56a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.19 2.46.56 3.58a1 1 0 01-.25 1.01l-2.19 2.2z"/>
+ </svg>
+</a>
 
 <!-- CONNECTED EXTERNAL JAVASCRIPT -->
 <script src="brand-logic.js?v=2"></script>
