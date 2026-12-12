@@ -34,16 +34,60 @@ a{text-decoration:none;color:inherit}
  letter-spacing:.5px;
 }
 
-/* HERO */
+/* HERO SLIDESHOW */
 .hero{
  min-height:650px;
  display:flex;
  align-items:center;
  padding:65px 0;
  color:#fff;
- background:
- linear-gradient(90deg,rgba(8,19,39,.88),rgba(8,19,39,.52)),
- url("images/chimney-hob-bg.jpg") center center/cover no-repeat
+ position:relative;
+ isolation:isolate;
+ overflow:hidden;
+ background:#101d35;
+}
+.hero-slide{
+ position:absolute;
+ inset:0;
+ z-index:-2;
+ background-position:center center;
+ background-size:cover;
+ background-repeat:no-repeat;
+ opacity:0;
+ animation:heroSlideshow 12s infinite;
+}
+.hero-slide:nth-child(1){
+ background-image:url("images/slide-1.jpg");
+ animation-delay:0s;
+}
+.hero-slide:nth-child(2){
+ background-image:url("images/slide-2.jpg");
+ animation-delay:-3s;
+}
+.hero-slide:nth-child(3){
+ background-image:url("images/slide-3.jpg");
+ animation-delay:-6s;
+}
+.hero-slide:nth-child(4){
+ background-image:url("images/slide-4.jpg");
+ animation-delay:-9s;
+}
+@keyframes heroSlideshow{
+ 0%{opacity:1}
+ 20%{opacity:1}
+ 25%{opacity:0}
+ 100%{opacity:0}
+}
+.hero::after{
+ content:"";
+ position:absolute;
+ inset:0;
+ z-index:-1;
+ background:linear-gradient(
+  90deg,
+  rgba(8,19,39,.88),
+  rgba(8,19,39,.52)
+ );
 }
 .hero-content{max-width:780px}
 .hero-logo{
@@ -133,9 +177,13 @@ a{text-decoration:none;color:inherit}
 }
 .booking-form button:hover{background:#e97412}
 
-/* SERVICES */
+/* FIVE PHOTO SERVICE SECTION */
 .services-section{background:#fff}
-.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.service-grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:22px;
+}
 .service-card{
  background:#fff;
  border:1px solid #e7eaf0;
@@ -143,15 +191,26 @@ a{text-decoration:none;color:inherit}
  overflow:hidden;
  transition:.3s
 }
-.service-card:hover{transform:translateY(-5px);box-shadow:0 10px 25px rgba(0,0,0,.09)}
+.service-card:hover{
+ transform:translateY(-5px);
+ box-shadow:0 10px 25px rgba(0,0,0,.09)
+}
 .service-card img{
  width:100%;
- height:190px;
+ height:210px;
  object-fit:cover;
  display:block
 }
-.service-card h3{color:#101d35;font-size:19px;padding:16px 15px 5px}
-.service-card p{color:#687386;font-size:14px;padding:0 15px 20px}
+.service-card h3{
+ color:#101d35;
+ font-size:19px;
+ padding:16px 15px 5px
+}
+.service-card p{
+ color:#687386;
+ font-size:14px;
+ padding:0 15px 20px
+}
 
 /* CONTENT */
 .content-section{background:#f3f5f9}
@@ -262,8 +321,8 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
  .hero{
   min-height:650px;
   padding:55px 0;
-  background-position:center center
  }
+ .hero-slide{background-position:center center}
  .hero-content{width:92%}
  .hero-logo{width:210px;height:100px;margin-bottom:27px}
  .hero h1{font-size:39px;line-height:1.19}
@@ -275,12 +334,17 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
  .booking-form{grid-template-columns:1fr;padding:20px}
  .booking-form textarea,.booking-form button{grid-column:auto}
  .service-grid{grid-template-columns:1fr 1fr;gap:12px}
- .service-card img{height:125px}
+ .service-card img{height:135px}
  .service-card h3{font-size:15px;padding:12px 10px 5px}
  .service-card p{font-size:12px;padding:0 10px 14px}
  .features,.process-grid{grid-template-columns:1fr}
  .footer-grid{grid-template-columns:1fr;gap:30px}
  .floating-call{width:64px;height:64px;right:16px;bottom:20px}
+}
+@media(prefers-reduced-motion:reduce){
+ .hero-slide{animation:none}
+ .hero-slide:first-of-type{opacity:1}
+ .floating-call{animation:none}
 }
 </style>
 </head>
@@ -295,8 +359,14 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
  </div>
 </header>
 
-<!-- HERO -->
+<!-- HERO WITH FOUR PHOTO SLIDESHOW -->
 <section class="hero">
+
+ <div class="hero-slide" aria-hidden="true"></div>
+ <div class="hero-slide" aria-hidden="true"></div>
+ <div class="hero-slide" aria-hidden="true"></div>
+ <div class="hero-slide" aria-hidden="true"></div>
+
  <div class="container hero-content">
 
   <img id="brandLogo" class="hero-logo" src="" alt="">
@@ -361,39 +431,45 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
  </div>
 </section>
 
-<!-- SERVICES -->
+<!-- FIVE PHOTO DESCRIPTIONS -->
 <section class="services-section section">
  <div class="container">
 
   <div class="section-heading">
    <h2>Our Kitchen Appliance Services</h2>
-   <p>Service and repair appointment assistance for kitchen appliances.</p>
+   <p>Explore our kitchen appliance service and appointment assistance.</p>
   </div>
 
   <div class="service-grid">
 
    <div class="service-card">
-    <img src="images/service-1.jpg" alt="Kitchen chimney cleaning and repair" loading="lazy">
-    <h3>Chimney Service</h3>
-    <p>Kitchen chimney cleaning, inspection, installation and repair assistance.</p>
+    <img src="images/photo-1.jpg" alt="Kitchen chimney cleaning service" loading="lazy">
+    <h3>Kitchen Chimney Cleaning</h3>
+    <p>Enquire about kitchen chimney filter cleaning, grease removal and routine maintenance assistance.</p>
    </div>
 
    <div class="service-card">
-    <img src="images/service-2.jpg" alt="Kitchen hob service" loading="lazy">
-    <h3>Hob Service</h3>
-    <p>Kitchen hob inspection, maintenance and repair assistance.</p>
+    <img src="images/photo-2.jpg" alt="Kitchen chimney inspection and repair" loading="lazy">
+    <h3>Chimney Inspection & Repair</h3>
+    <p>Request an inspection for chimney performance issues and discuss suitable repair options.</p>
    </div>
 
    <div class="service-card">
-    <img src="images/service-3.jpg" alt="Kitchen gas stove service" loading="lazy">
+    <img src="images/photo-3.jpg" alt="Kitchen hob inspection and maintenance" loading="lazy">
+    <h3>Kitchen Hob Service</h3>
+    <p>Get appointment assistance for kitchen hob inspection, maintenance and repair enquiries.</p>
+   </div>
+
+   <div class="service-card">
+    <img src="images/photo-4.jpg" alt="Kitchen gas stove inspection and service" loading="lazy">
     <h3>Gas Stove Service</h3>
-    <p>Gas stove inspection, maintenance and service assistance.</p>
+    <p>Enquire about gas stove inspection, maintenance and service requirements.</p>
    </div>
 
    <div class="service-card">
-    <img src="images/service-4.jpg" alt="Kitchen chimney deep cleaning" loading="lazy">
-    <h3>Deep Cleaning</h3>
-    <p>Kitchen chimney cleaning and maintenance enquiries.</p>
+    <img src="images/photo-5.jpg" alt="Kitchen chimney installation and maintenance" loading="lazy">
+    <h3>Chimney Installation</h3>
+    <p>Discuss kitchen chimney installation requirements and check appointment availability.</p>
    </div>
 
   </div>
