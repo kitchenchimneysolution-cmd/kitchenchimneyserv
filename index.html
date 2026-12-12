@@ -17,6 +17,23 @@ body{font-family:Arial,Helvetica,sans-serif;color:#273348;line-height:1.6;backgr
 a{text-decoration:none;color:inherit}
 .container{width:92%;max-width:1180px;margin:auto}
 
+/* HEADER */
+.site-header{
+ background:#101d35;
+ padding:15px 0;
+}
+.header-content{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+}
+.business-name{
+ color:#ff9b36;
+ font-size:25px;
+ font-weight:800;
+ letter-spacing:.5px;
+}
+
 /* HERO */
 .hero{
  min-height:650px;
@@ -200,6 +217,7 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
  .footer-grid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:550px){
+ .business-name{font-size:21px}
  .hero{
   min-height:650px;
   padding:55px 0;
@@ -226,6 +244,14 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
 </head>
 
 <body>
+
+<!-- HEADER -->
+<header class="site-header">
+ <div class="container header-content">
+  <a href="./" class="business-name">Kitchen Chimney Care</a>
+  <a href="tel:+918796284796" class="btn btn-orange">Call Now</a>
+ </div>
+</header>
 
 <!-- HERO -->
 <section class="hero">
@@ -339,7 +365,7 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
   <h2>Kitchen Appliance Service & Repair in Ghaziabad and Noida</h2>
 
   <p>
-   Kitchen Chimney Solution is a service provider
+   Kitchen Chimney Care is a service provider
    offering kitchen appliance service and repair appointment
    assistance in Ghaziabad and Noida.
   </p>
@@ -522,14 +548,13 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
   <div class="footer-grid">
 
    <div>
-    <h3>Kitchen Chimney Solution</h3>
+    <h3>Kitchen Chimney Care</h3>
     <p>Kitchen appliance service and repair appointment assistance.</p>
     <p>Phone: <a href="tel:+918796284796">+91 8796284796</a></p>
-    <p>Email: <a href="mailto:kitchenchimneysolution@gmail.com">kitchenchimneysolution@gmail.com</a></p>
+    <p>Email: <a href="mailto:ghaziabadchimneyservice@gmail.com">ghaziabadchimneyservice@gmail.com</a></p>
     <p>
-     328, Village Chipiyana Khurd Urf Tigri,
-     Street No. 6, Gol Chakkar,
-     Ghaziabad, UP 201009.
+     B-37, Near Taj Highway, Gol Chakkar,
+     Chipiyana Khurd Urf Tigri, UP 201009.
     </p>
    </div>
 
@@ -561,7 +586,7 @@ footer p{color:#d1d8e3;font-size:14px;margin-bottom:12px}
   <div class="footer-disclaimer">
    <p>
     © <span id="year"></span>
-    Kitchen Chimney Solution. All Rights Reserved.
+    Kitchen Chimney Care. All Rights Reserved.
    </p>
    <p>
     Not affiliated with or endorsed by
