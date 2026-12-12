@@ -1,6 +1,6 @@
 
 /* =========================================
-   KITCHEN CHIMNEY SOLUTION
+   KITCHEN CHIMNEY CARE
    SIX BRAND DYNAMIC WEBSITE SYSTEM
    API CONNECTION: /api/track
 ========================================= */
@@ -57,6 +57,13 @@ function displayBrand(brandKey) {
     if (!selected) return;
 
     activeBrand = selected;
+
+    // HIDE COMPLETE HEADER ON BRAND PAGES
+    const header = document.querySelector(".site-header");
+
+    if (header) {
+        header.style.display = "none";
+    }
 
     const logo = document.getElementById("brandLogo");
     const heading = document.getElementById("heroHeading");
@@ -144,7 +151,7 @@ async function initializeBrand() {
 
     /*
        PRIORITY 2:
-       GOOGLE ADS KEYWORD PARAMETER
+       KEYWORD PARAMETER
     */
 
     if (!keyword) {
@@ -245,7 +252,7 @@ if (bookingForm) {
             : "Not specified";
 
         const whatsappMessage =
-            "Kitchen Chimney Solution - Booking Request\n\n" +
+            "Kitchen Chimney Care - Booking Request\n\n" +
             "Brand: " + selectedBrandName + "\n" +
             "Name: " + name + "\n" +
             "Mobile: " + phone + "\n" +
